@@ -1,6 +1,6 @@
 window.VIOLATION_DESK_DATA = {
-  "generatedAt": "2026-11-29T17:59:48+00:00",
-  "leadsReviewed": 1692,
+  "generatedAt": "2026-11-30T22:44:14+00:00",
+  "leadsReviewed": 1689,
   "activeSources": [
     "NYC",
     "Chicago",
@@ -503,7 +503,7 @@ window.VIOLATION_DESK_DATA = {
       "agency": "Chicago Department of Public Health",
       "status": "No Entry",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2646694",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: 6-202.15: OBSERVED OPENING AT BASE OF REAR EXIT DOOR.",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: 6-501.111: OBSERVED PEST ACTIVITY IN FACILITY.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -912,48 +912,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|r & a sourdough|942 w huron st, chicago, il, 60642|2026-10-30|",
-      "rank": 46,
-      "case": "R & A SOURDOUGH",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "942 W HURON ST, CHICAGO, IL, 60642",
-      "inspectionDate": "2026-10-30",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2646098",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED 55 SMALL AND LARGE LIVE FLIES FLYING THROUGHOUT REAR PREP AREA, DRY STORAGE ON EXTERIOR SURFACES OF WORKING INGREDIENTS, IN DISHWASHING AREA ON WALLS AND SURFACES OF STORED KITCHENWARE AND ON EXTE...",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|le popular bakery|2809 w 63rd st, chicago, il, 60629|2026-10-30|",
-      "rank": 47,
-      "case": "LE POPULAR BAKERY",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "2809 W 63RD ST, CHICAGO, IL, 60629",
-      "inspectionDate": "2026-10-30",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2646092",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED APPROXIMATELY 100 RAT DROPPINGS IN BASEMENT AREA.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "chicago|golden crust pizzeria|4620 n kedzie ave, chicago, il, 60625|2026-10-28|",
-      "rank": 48,
+      "rank": 46,
       "case": "GOLDEN CRUST PIZZERIA",
       "score": 81,
       "section": "The Vermin Wire",
@@ -973,7 +933,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|rio 150|16801 caldwell creek dr` \n \nhuntersville, nc 28078|8/5/2026|20600110472",
-      "rank": 49,
+      "rank": 47,
       "case": "RIO 150",
       "score": 81,
       "section": "The Vermin Wire",
@@ -993,7 +953,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|rio 150|16801 caldwell creek dr` \n \nhuntersville, nc 28078|8/17/2026|20600110472",
-      "rank": 50,
+      "rank": 48,
       "case": "RIO 150",
       "score": 81,
       "section": "The Vermin Wire",
@@ -1013,7 +973,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|pete's market|5724 s kedzie ave, chicago, il, 60629|2026-11-27|",
-      "rank": 51,
+      "rank": 49,
       "case": "PETE'S MARKET",
       "score": 80,
       "section": "The Closure Watch",
@@ -1033,7 +993,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|bojonos|4187-4189 n clarendon ave, chicago, il, 60613|2026-11-24|",
-      "rank": 52,
+      "rank": 50,
       "case": "BOJONOS",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1053,7 +1013,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|7 oceans sale market|3452 w chicago ave, chicago, il, 60651|2026-11-23|",
-      "rank": 53,
+      "rank": 51,
       "case": "7 OCEANS SALE MARKET",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1073,7 +1033,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|phil's pizza d'oro|5804 n milwaukee ave, chicago, il, 60646|2026-11-23|",
-      "rank": 54,
+      "rank": 52,
       "case": "PHIL'S PIZZA D'ORO",
       "score": 80,
       "section": "The Closure Watch",
@@ -1093,7 +1053,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|fiesta tamaleria el barrio, inc.|1820 w 18th st, chicago, il, 60608|2026-11-18|",
-      "rank": 55,
+      "rank": 53,
       "case": "FIESTA TAMALERIA EL BARRIO, INC.",
       "score": 80,
       "section": "The Closure Watch",
@@ -1113,7 +1073,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|1st hunan spring, inc|5279 n elston ave, chicago, il, 60630|2026-11-02|",
-      "rank": 56,
+      "rank": 54,
       "case": "1st HUNAN SPRING, INC",
       "score": 80,
       "section": "The Closure Watch",
@@ -1133,7 +1093,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|st. thomas of canterbury|4827 n kenmore ave, chicago, il, 60640|2026-10-29|",
-      "rank": 57,
+      "rank": 55,
       "case": "ST. THOMAS OF CANTERBURY",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1153,7 +1113,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|passages  charter school|1643 w bryn mawr ave, chicago, il, 60660|2026-10-28|",
-      "rank": 58,
+      "rank": 56,
       "case": "Passages  Charter School",
       "score": 80,
       "section": "The Closure Watch",
@@ -1173,7 +1133,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|el pueblito mexican grill|5152 n cicero ave, chicago, il, 60630|2026-10-27|",
-      "rank": 59,
+      "rank": 57,
       "case": "EL PUEBLITO MEXICAN GRILL",
       "score": 80,
       "section": "The Closure Watch",
@@ -1193,7 +1153,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|family dollar|6349 s cottage grove ave, chicago, il, 60637|2026-10-27|",
-      "rank": 60,
+      "rank": 58,
       "case": "FAMILY DOLLAR",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1213,7 +1173,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "la_county_closures|qin west chinese cuisine|727 n broadway ste 111, los angeles|04/09/2026|",
-      "rank": 61,
+      "rank": 59,
       "case": "QIN WEST CHINESE CUISINE",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1233,7 +1193,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "la_county_closures|qin west chinese cuisine|727 n broadway ste 111, los angeles|03/26/2026|",
-      "rank": 62,
+      "rank": 60,
       "case": "QIN WEST CHINESE CUISINE",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1253,7 +1213,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "la_county_closures|qin west chinese cuisine|727 n broadway ste 111, los angeles|03/23/2026|",
-      "rank": 63,
+      "rank": 61,
       "case": "QIN WEST CHINESE CUISINE",
       "score": 80,
       "section": "The Vermin Wire",
@@ -1273,7 +1233,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|steve's lounge|13200 s baltimore ave, chicago, il, 60633|2026-11-23|",
-      "rank": 64,
+      "rank": 62,
       "case": "STEVE'S LOUNGE",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1293,7 +1253,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|la chaparrita|4559 s richmond st, chicago, il, 60632|2026-11-19|",
-      "rank": 65,
+      "rank": 63,
       "case": "LA CHAPARRITA",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1313,7 +1273,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|the austin oasis, llc|901 s austin blvd, chicago, il, 60644|2026-11-12|",
-      "rank": 66,
+      "rank": 64,
       "case": "THE AUSTIN OASIS, LLC",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1333,7 +1293,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|grand foods|5202 w grand ave, chicago, il, 60639|2026-11-12|",
-      "rank": 67,
+      "rank": 65,
       "case": "GRAND FOODS",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1353,7 +1313,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|the bad apple|4300-4304 n lincoln ave, chicago, il, 60618|2026-11-05|",
-      "rank": 68,
+      "rank": 66,
       "case": "THE BAD APPLE",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1373,7 +1333,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|chipotle mexican grill|2302 w 95th st, chicago, il, 60643|2026-10-26|",
-      "rank": 69,
+      "rank": 67,
       "case": "CHIPOTLE MEXICAN GRILL",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1393,7 +1353,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|brixx wood fired pizza|9820 rea rd suite f\n \ncharlotte, nc 28277|9/9/2026|2060015591",
-      "rank": 70,
+      "rank": 68,
       "case": "BRIXX WOOD FIRED PIZZA",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1413,7 +1373,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|a.p. deli inc. xi|1759 e 75th st, chicago, il, 60649|2026-11-24|",
-      "rank": 71,
+      "rank": 69,
       "case": "A.P. DELI INC. XI",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1433,7 +1393,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|rainbow beach sub shop|7520 s exchange ave, chicago, il, 60649|2026-11-23|",
-      "rank": 72,
+      "rank": 70,
       "case": "RAINBOW BEACH SUB SHOP",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1453,7 +1413,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|asador mv|4117 w 47th st, chicago, il, 60632|2026-11-23|",
-      "rank": 73,
+      "rank": 71,
       "case": "ASADOR MV",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1473,7 +1433,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|hon kee bbq & seafood restaurant inc|5009 n winthrop ave, chicago, il, 60640|2026-11-23|",
-      "rank": 74,
+      "rank": 72,
       "case": "HON KEE BBQ & SEAFOOD RESTAURANT INC",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1493,7 +1453,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|mohsen food mart inc|4156 w cermak rd, chicago, il, 60623|2026-11-23|",
-      "rank": 75,
+      "rank": 73,
       "case": "MOHSEN FOOD MART INC",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1513,7 +1473,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|ezankaya|1320-1322 w devon ave, chicago, il, 60660|2026-11-23|",
-      "rank": 76,
+      "rank": 74,
       "case": "EZANKAYA",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1533,7 +1493,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|wee read day care academy|5624 w madison st, chicago, il, 60644|2026-11-18|",
-      "rank": 77,
+      "rank": 75,
       "case": "Wee Read Day Care Academy",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1553,7 +1513,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|power day care center|725 w 123rd st, chicago, il, 60628|2026-11-18|",
-      "rank": 78,
+      "rank": 76,
       "case": "POWER DAY CARE CENTER",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1573,7 +1533,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|cafe el tapatio|3400-3402 n ashland ave, chicago, il, 60657|2026-11-18|",
-      "rank": 79,
+      "rank": 77,
       "case": "CAFE EL TAPATIO",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1593,7 +1553,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|las islas marias|5401 s pulaski rd, chicago, il, 60632|2026-11-17|",
-      "rank": 80,
+      "rank": 78,
       "case": "LAS ISLAS MARIAS",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1604,6 +1564,46 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2646906",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED PEST ACTIVITY IN FACILITY.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|pho 777 restaurant|1104-1106 w argyle st, chicago, il, 60640|2026-11-17|",
+      "rank": 79,
+      "case": "PHO 777 RESTAURANT",
+      "score": 78,
+      "section": "The Vermin Wire",
+      "violationType": "Roaches / cockroaches",
+      "location": "1104-1106 W ARGYLE ST, CHICAGO, IL, 60640",
+      "inspectionDate": "2026-11-17",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2646857",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: NOTED OVER 6 LIVE ROACHES ON FLOOR AROUND THE HEATING UNIT, UNDERNEATH SHELVING AT THE REAR DRY STORAGE AND ON PREP TABLE WITH TOGO CONTAINERS BY THE 3 COMPARTMENT SINK NEXT TO THE ICE MACHINE.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|potbelly sandwich works llc|1459 w taylor st, chicago, il, 60607|2026-11-12|",
+      "rank": 80,
+      "case": "POTBELLY SANDWICH WORKS LLC",
+      "score": 78,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "1459 W TAYLOR ST, CHICAGO, IL, 60607",
+      "inspectionDate": "2026-11-12",
+      "agency": "Chicago Department of Public Health",
+      "status": "Pass",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2646680",
+      "grossestDetail": "SINGLE-USE/SINGLE-SERVICE ARTICLES: PROPERLY STORED & USED - Comments:  4-903.12: SINGLE SERVICE ARTICLES STORED UNDER UNSHIELDED SEWER LINES IN BASEMENT.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -3432,28 +3432,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "mecklenburg_county|flying saucer|9605 n tryon st \n \ncharlotte, nc 28262|8/31/2026|2060014321",
-      "rank": 172,
-      "case": "FLYING SAUCER",
-      "score": 75,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "9605 N TRYON ST \n \nCHARLOTTE, NC 28262",
-      "inspectionDate": "8/31/2026",
-      "agency": "Mecklenburg County Health Department",
-      "status": "Score 94.50 / Grade A",
-      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
-      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "mecklenburg_county|taste of india|2130 e arbors dr ste 125\n \ncharlotte, nc 28262|9/9/2026|20600111708",
-      "rank": 173,
+      "rank": 172,
       "case": "TASTE OF INDIA",
       "score": 74,
       "section": "The Closure Watch",
@@ -3473,7 +3453,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|harris teeter #258 deli/starbucks|8600 university city bv \n \ncharlotte, nc 28213|9/9/2026|2060017420",
-      "rank": 174,
+      "rank": 173,
       "case": "HARRIS TEETER #258 DELI/STARBUCKS",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3493,7 +3473,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|cantina louie matthews|2225 matthews township py ste c\n \ncharlotte, nc 28105|9/9/2026|20600110276",
-      "rank": 175,
+      "rank": 174,
       "case": "CANTINA LOUIE MATTHEWS",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3513,7 +3493,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|amelies park rd|4321 park rd \n \ncharlotte, nc 28209|9/9/2026|2060018901",
-      "rank": 176,
+      "rank": 175,
       "case": "AMELIES PARK RD",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3533,7 +3513,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|starbucks #10389|13129 s tryon st \n \ncharlotte, nc 28278|9/9/2026|2060018511",
-      "rank": 177,
+      "rank": 176,
       "case": "STARBUCKS #10389",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3553,7 +3533,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|oh my soul|3046 n davidson st \n \ncharlotte, nc 28205|9/9/2026|2060019775",
-      "rank": 178,
+      "rank": 177,
       "case": "OH MY SOUL",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3573,7 +3553,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|la finca mexican restaurant|4801 n tryon st suite p\n \ncharlotte, nc 28213|9/9/2026|2060017807",
-      "rank": 179,
+      "rank": 178,
       "case": "LA FINCA MEXICAN RESTAURANT",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3593,7 +3573,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|dunkin donuts # 351140|9005 e independence bv \n \nmatthews, nc 28105|9/8/2026|20600110168",
-      "rank": 180,
+      "rank": 179,
       "case": "DUNKIN DONUTS # 351140",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3613,7 +3593,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|big air trampoline park|2408 sardis rd n \n \ncharlotte, nc 28227|9/8/2026|2060018965",
-      "rank": 181,
+      "rank": 180,
       "case": "BIG AIR TRAMPOLINE PARK",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3633,7 +3613,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|triveni express|9539 pinnacle dr suite 100\n \ncharlotte, nc 28262|9/8/2026|2060019556",
-      "rank": 182,
+      "rank": 181,
       "case": "TRIVENI EXPRESS",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3653,7 +3633,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|starbucks ballantyne commons|5361 ballantyne commons py #100\n \ncharlotte, nc 28277|9/4/2026|20600111118",
-      "rank": 183,
+      "rank": 182,
       "case": "STARBUCKS BALLANTYNE COMMONS",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3673,7 +3653,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|tacos el nevado|4715 central av \n \ncharlotte, nc 28205|9/30/2026|2060016864",
-      "rank": 184,
+      "rank": 183,
       "case": "TACOS EL NEVADO",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3682,6 +3662,26 @@ window.VIOLATION_DESK_DATA = {
       "inspectionDate": "9/30/2026",
       "agency": "Mecklenburg County Health Department",
       "status": "Score 94 / Grade A",
+      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
+      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "mecklenburg_county|showmars - providence|10612 providence rd suite a\n \ncharlotte, nc 28277|9/30/2026|2060013682",
+      "rank": 184,
+      "case": "SHOWMARS - PROVIDENCE",
+      "score": 73,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "10612 PROVIDENCE RD SUITE A\n \nCHARLOTTE, NC 28277",
+      "inspectionDate": "9/30/2026",
+      "agency": "Mecklenburg County Health Department",
+      "status": "Score 96.50 / Grade A",
       "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
       "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
