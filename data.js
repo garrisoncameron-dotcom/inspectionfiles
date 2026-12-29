@@ -1,6 +1,6 @@
 window.VIOLATION_DESK_DATA = {
-  "generatedAt": "2026-12-28T20:12:28+00:00",
-  "leadsReviewed": 1713,
+  "generatedAt": "2026-12-29T17:26:31+00:00",
+  "leadsReviewed": 1726,
   "activeSources": [
     "NYC",
     "Chicago",
@@ -212,28 +212,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|el capitan restaurant|3754-3758 w armitage ave, chicago, il, 60647|2026-12-07|",
-      "rank": 11,
-      "case": "EL CAPITAN RESTAURANT",
-      "score": 84,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "3754-3758 W ARMITAGE AVE, CHICAGO, IL, 60647",
-      "inspectionDate": "2026-12-07",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647696",
-      "grossestDetail": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED - Comments: OBSERVED OUTSIDE GARBAGE DUMPSTER WITH OVERFLOWING TRASH LIDS PREVENTING PROPER LID CLOSURE.INSTRUCTED TO INCREASE SERVICE PICK-UP OR LARGER GARBAGE DUMPSTER MUST BE ABLE TO CLOSE AND REM...",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "chicago|noodlebird|2951-2957 w diversey ave, chicago, il, 60647|2026-12-07|",
-      "rank": 12,
+      "rank": 11,
       "case": "NOODLEBIRD",
       "score": 84,
       "section": "The Vermin Wire",
@@ -244,6 +224,26 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647663",
       "grossestDetail": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED - Comments: OBSERVED OUTSIDE GARBAGE DUMPSTERS WITH OVERFLOWING TRASH LIDS PREVENTING PROPER LID CLOSURE.INSTRUCTED TO INCREASE SERVICE PICK-UP OR LARGER GARBAGE DUMPSTER MUST BE ABLE TO CLOSE AND RE...",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|el capitan restaurant|3754-3758 w armitage ave, chicago, il, 60647|2026-12-07|",
+      "rank": 12,
+      "case": "EL CAPITAN RESTAURANT",
+      "score": 84,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "3754-3758 W ARMITAGE AVE, CHICAGO, IL, 60647",
+      "inspectionDate": "2026-12-07",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647696",
+      "grossestDetail": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED - Comments: OBSERVED OUTSIDE GARBAGE DUMPSTER WITH OVERFLOWING TRASH LIDS PREVENTING PROPER LID CLOSURE.INSTRUCTED TO INCREASE SERVICE PICK-UP OR LARGER GARBAGE DUMPSTER MUST BE ABLE TO CLOSE AND REM...",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -372,28 +372,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|kohinoor bar and grill|1450 w webster ave, chicago, il, 60614|2026-12-01|",
-      "rank": 19,
-      "case": "KOHINOOR BAR AND GRILL",
-      "score": 83,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "1450 W WEBSTER AVE, CHICAGO, IL, 60614",
-      "inspectionDate": "2026-12-01",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647441",
-      "grossestDetail": "SEWAGE & WASTE WATER PROPERLY DISPOSED - Comments: OBSERVED EXCESSIVE WASTEWATER BACKUP UNDER LOW TEMP DISH MACHINE WHEN CYCLE BEGAN.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "chicago|omakai sushi|951 w fulton market, chicago, il, 60607|2026-12-01|",
-      "rank": 20,
+      "rank": 19,
       "case": "OMAKAI SUSHI",
       "score": 83,
       "section": "The Closure Watch",
@@ -413,7 +393,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|little caesar enterprises, inc.|2906 w 63rd st, chicago, il, 60629|2026-12-01|",
-      "rank": 21,
+      "rank": 20,
       "case": "LITTLE CAESAR ENTERPRISES, INC.",
       "score": 83,
       "section": "The Vermin Wire",
@@ -424,6 +404,26 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647455",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED APPROXIMATELY 80 MOUSE DROPPINGS SCATTERED THROUGHOUT FACILITY IN THE FOLLOWING AREAS; REAR DISH AREA NEAR EXTERIOR DOOR AND ALONG WALL BEHIND THREE COMPARTMENT SINK, BEHIND OVEN SYSTEM, IN ACCESS...",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|kohinoor bar and grill|1450 w webster ave, chicago, il, 60614|2026-12-01|",
+      "rank": 21,
+      "case": "KOHINOOR BAR AND GRILL",
+      "score": 83,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "1450 W WEBSTER AVE, CHICAGO, IL, 60614",
+      "inspectionDate": "2026-12-01",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647441",
+      "grossestDetail": "SEWAGE & WASTE WATER PROPERLY DISPOSED - Comments: OBSERVED EXCESSIVE WASTEWATER BACKUP UNDER LOW TEMP DISH MACHINE WHEN CYCLE BEGAN.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -472,28 +472,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|bethel new life, inc.|4950 w thomas st, chicago, il, 60651|2026-12-17|",
-      "rank": 24,
-      "case": "BETHEL NEW LIFE, INC.",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Roaches / cockroaches",
-      "location": "4950 W THOMAS ST, CHICAGO, IL, 60651",
-      "inspectionDate": "2026-12-17",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648316",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED LIVE ROACH CRAWLING ON WALL UNDER EQUIPMENT IN DISHWASHING AREA BEHIND SERVING LINE.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "chicago|sheridan social|6606 n sheridan rd, chicago, il, 60626|2026-12-17|",
-      "rank": 25,
+      "rank": 24,
       "case": "SHERIDAN SOCIAL",
       "score": 81,
       "section": "The Vermin Wire",
@@ -504,6 +484,26 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648309",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: FOUND EVIDENCE OF RATS AT PREMISES.OBSERVED 50 RAT DROPPINGS UNDER BOOTHS AT FRONT BAR AREAS.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|bethel new life, inc.|4950 w thomas st, chicago, il, 60651|2026-12-17|",
+      "rank": 25,
+      "case": "BETHEL NEW LIFE, INC.",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Roaches / cockroaches",
+      "location": "4950 W THOMAS ST, CHICAGO, IL, 60651",
+      "inspectionDate": "2026-12-17",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648316",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED LIVE ROACH CRAWLING ON WALL UNDER EQUIPMENT IN DISHWASHING AREA BEHIND SERVING LINE.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -592,8 +592,28 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|walgreens #259|3358 n western ave, chicago, il, 60618|2026-12-09|",
+      "id": "chicago|chicago waffles ls|4768 n lincoln ave, chicago, il, 60625|2026-12-10|",
       "rank": 30,
+      "case": "CHICAGO WAFFLES LS",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "4768 N LINCOLN AVE, CHICAGO, IL, 60625",
+      "inspectionDate": "2026-12-10",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647948",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED 10 RAT DROPPINGS ON THE FLOOR OF THE BASEMENT STORAGE ROOM IN THE CORNERS ALONG THE WALLS BY THE CHEST FREEZERS.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|walgreens #259|3358 n western ave, chicago, il, 60618|2026-12-09|",
+      "rank": 31,
       "case": "WALGREENS #259",
       "score": 81,
       "section": "The Vermin Wire",
@@ -613,7 +633,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|giant|3209 w armitage ave, chicago, il, 60647|2026-12-09|",
-      "rank": 31,
+      "rank": 32,
       "case": "GIANT",
       "score": 81,
       "section": "The Vermin Wire",
@@ -633,7 +653,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|izalco, inc.|4377 w 26th st, chicago, il, 60623|2026-12-09|",
-      "rank": 32,
+      "rank": 33,
       "case": "IZALCO, INC.",
       "score": 81,
       "section": "The Vermin Wire",
@@ -652,8 +672,28 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
+      "id": "chicago|little fox dayschool|5014 n lincoln ave, chicago, il, 60625|2026-12-08|",
+      "rank": 34,
+      "case": "LITTLE FOX DAYSCHOOL",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "5014 N LINCOLN AVE, CHICAGO, IL, 60625",
+      "inspectionDate": "2026-12-08",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647835",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED EVIDENCE OF RODENT ACTIVITY ON THE PREMISES.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
       "id": "chicago|huck finn donuts|3414 s archer ave, chicago, il, 60608|2026-12-08|",
-      "rank": 33,
+      "rank": 35,
       "case": "HUCK FINN DONUTS",
       "score": 81,
       "section": "The Vermin Wire",
@@ -672,8 +712,28 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
+      "id": "chicago|zoomies|3449-3455 n elston ave, chicago, il, 60618|2026-12-08|",
+      "rank": 36,
+      "case": "ZOOMIES",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "3449-3455 N ELSTON AVE, CHICAGO, IL, 60618",
+      "inspectionDate": "2026-12-08",
+      "agency": "Chicago Department of Public Health",
+      "status": "Pass; Pass w/ Conditions",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647812",
+      "grossestDetail": "MUST REMOVE CLUTTER CLEAN AND ORGANIZE ROOM TO PREVENT RODENT HARBORAGE.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
       "id": "chicago|la coco restaurant|3808 w lawrence ave, chicago, il, 60625|2026-12-08|",
-      "rank": 34,
+      "rank": 37,
       "case": "LA COCO RESTAURANT",
       "score": 81,
       "section": "The Vermin Wire",
@@ -693,7 +753,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|pho 891 vietnamese kitchen|2916 w irving park rd, chicago, il, 60618|2026-12-08|",
-      "rank": 35,
+      "rank": 38,
       "case": "Pho 891 VIETNAMESE KITCHEN",
       "score": 81,
       "section": "The Vermin Wire",
@@ -704,66 +764,6 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647771",
       "grossestDetail": "MUST REMOVED CLUTTER AND UNNECESSARY ITEMS CLEAN AND ORGANIZE AREA TO PREVENT RODENT HARBORAGE.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|zoomies|3449-3455 n elston ave, chicago, il, 60618|2026-12-08|",
-      "rank": 36,
-      "case": "ZOOMIES",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "3449-3455 N ELSTON AVE, CHICAGO, IL, 60618",
-      "inspectionDate": "2026-12-08",
-      "agency": "Chicago Department of Public Health",
-      "status": "Pass w/ Conditions",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647816",
-      "grossestDetail": "MUST REMOVE CLUTTER CLEAN AND ORGANIZE ROOM TO PREVENT RODENT HARBORAGE.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|little fox dayschool|5014 n lincoln ave, chicago, il, 60625|2026-12-08|",
-      "rank": 37,
-      "case": "LITTLE FOX DAYSCHOOL",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "5014 N LINCOLN AVE, CHICAGO, IL, 60625",
-      "inspectionDate": "2026-12-08",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647835",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED EVIDENCE OF RODENT ACTIVITY ON THE PREMISES.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|martha's fresh produce|5637 w fullerton ave, chicago, il, 60639|2026-12-07|",
-      "rank": 38,
-      "case": "MARTHA'S FRESH PRODUCE",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "5637 W FULLERTON AVE, CHICAGO, IL, 60639",
-      "inspectionDate": "2026-12-07",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647660",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED RETAIL FOOD ESTABLISHMENT WITHOUT A LICENSED PEST CONTROL OPERATOR.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -792,8 +792,28 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|popeye's chicken|2556 s california ave, chicago, il, 60608|2026-12-03|",
+      "id": "chicago|martha's fresh produce|5637 w fullerton ave, chicago, il, 60639|2026-12-07|",
       "rank": 40,
+      "case": "MARTHA'S FRESH PRODUCE",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "5637 W FULLERTON AVE, CHICAGO, IL, 60639",
+      "inspectionDate": "2026-12-07",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647660",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED RETAIL FOOD ESTABLISHMENT WITHOUT A LICENSED PEST CONTROL OPERATOR.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|popeye's chicken|2556 s california ave, chicago, il, 60608|2026-12-03|",
+      "rank": 41,
       "case": "POPEYE'S CHICKEN",
       "score": 81,
       "section": "The Vermin Wire",
@@ -813,7 +833,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|walgreens #12150|5158 n lincoln ave, chicago, il, 60625|2026-12-03|",
-      "rank": 41,
+      "rank": 42,
       "case": "WALGREENS #12150",
       "score": 81,
       "section": "The Vermin Wire",
@@ -833,7 +853,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|mullen's bar & grill|7301 n western ave, chicago, il, 60645|2026-12-03|",
-      "rank": 42,
+      "rank": 43,
       "case": "MULLEN'S BAR & GRILL",
       "score": 81,
       "section": "The Vermin Wire",
@@ -852,8 +872,28 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
+      "id": "chicago|haibayo|1132 w argyle st, chicago, il, 60640|2026-12-02|",
+      "rank": 44,
+      "case": "HAIBAYO",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "1132 W ARGYLE ST, CHICAGO, IL, 60640",
+      "inspectionDate": "2026-12-02",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647484",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: NOTED OVER 20 MICE DROPPINGS ON COUNTER TOP OF THE PREP AREA.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
       "id": "chicago|gordo's tamales|2811 w 55th st, chicago, il, 60632|2026-12-02|",
-      "rank": 43,
+      "rank": 45,
       "case": "GORDO'S TAMALES",
       "score": 81,
       "section": "The Vermin Wire",
@@ -864,46 +904,6 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647485",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED OPENING AT BASE OF OUTER FRONT ENTRANCE DOOR.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|baba's famous steak and lemonade|3407 1/2 w madison st, chicago, il, 60624|2026-12-02|",
-      "rank": 44,
-      "case": "BABA'S FAMOUS STEAK AND LEMONADE",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "3407 1/2 W MADISON ST, CHICAGO, IL, 60624",
-      "inspectionDate": "2026-12-02",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647501",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: 6-501.111 OBSERVED OVER 50 RAT DROPPINGS ON FLOOR BEHIND REACH-IN COOLER, SHELVING UNITS AND OUTSIDE STORAGE AREAS.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|jet's pizza-il24|3510 w armitage ave, chicago, il, 60647|2026-12-02|",
-      "rank": 45,
-      "case": "JET'S PIZZA-IL24",
-      "score": 81,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "3510 W ARMITAGE AVE, CHICAGO, IL, 60647",
-      "inspectionDate": "2026-12-02",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647517",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED APPROXIMATELY 45 OR MORE SMALL RODENT DROPPINGS IN THE FOLLOWING PLACES DURING TIME OF INSPECTION., IN FRONT PREP ALONG WALL WHERE BOXES ARE STACKED, ALONG WALL UNDER PREP TABLE NEXT TO OVEN, SCAT...",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -932,18 +932,38 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|haibayo|1132 w argyle st, chicago, il, 60640|2026-12-02|",
+      "id": "chicago|baba's famous steak and lemonade|3407 1/2 w madison st, chicago, il, 60624|2026-12-02|",
       "rank": 47,
-      "case": "HAIBAYO",
+      "case": "BABA'S FAMOUS STEAK AND LEMONADE",
       "score": 81,
       "section": "The Vermin Wire",
       "violationType": "Rodents / vermin",
-      "location": "1132 W ARGYLE ST, CHICAGO, IL, 60640",
+      "location": "3407 1/2 W MADISON ST, CHICAGO, IL, 60624",
       "inspectionDate": "2026-12-02",
       "agency": "Chicago Department of Public Health",
       "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647484",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: NOTED OVER 20 MICE DROPPINGS ON COUNTER TOP OF THE PREP AREA.",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647501",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: 6-501.111 OBSERVED OVER 50 RAT DROPPINGS ON FLOOR BEHIND REACH-IN COOLER, SHELVING UNITS AND OUTSIDE STORAGE AREAS.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|jet's pizza-il24|3510 w armitage ave, chicago, il, 60647|2026-12-02|",
+      "rank": 48,
+      "case": "JET'S PIZZA-IL24",
+      "score": 81,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "3510 W ARMITAGE AVE, CHICAGO, IL, 60647",
+      "inspectionDate": "2026-12-02",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647517",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED APPROXIMATELY 45 OR MORE SMALL RODENT DROPPINGS IN THE FOLLOWING PLACES DURING TIME OF INSPECTION., IN FRONT PREP ALONG WALL WHERE BOXES ARE STACKED, ALONG WALL UNDER PREP TABLE NEXT TO OVEN, SCAT...",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -953,7 +973,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|chen's garden express|4445 n pulaski rd, chicago, il, 60630|2026-12-01|",
-      "rank": 48,
+      "rank": 49,
       "case": "CHEN'S GARDEN EXPRESS",
       "score": 81,
       "section": "The Vermin Wire",
@@ -964,26 +984,6 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647427",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED MORE THAN 15 RODENT DROPPINGS THROUGHOUT FACILITY INCLUDING IN DRY STORAGE AREA AND IN DISH AREA.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|dunkin donuts/baskin robbins|3347 w north ave, chicago, il, 60647|2026-11-24|",
-      "rank": 49,
-      "case": "DUNKIN DONUTS/BASKIN ROBBINS",
-      "score": 81,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "3347 W NORTH AVE, CHICAGO, IL, 60647",
-      "inspectionDate": "2026-11-24",
-      "agency": "Chicago Department of Public Health",
-      "status": "Pass",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647238",
-      "grossestDetail": "PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN - Comments: 6-201.11 OBSERVED TORN DUCT TAPE COVERING SEWAGE ACCESS INTERCEPTOR IN REAR DISHWASHING/STORAGE AREA.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -1192,28 +1192,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|white castle #23|3212 w addison st, chicago, il, 60618|2026-12-21|",
-      "rank": 60,
-      "case": "WHITE CASTLE #23",
-      "score": 79,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "3212 W ADDISON ST, CHICAGO, IL, 60618",
-      "inspectionDate": "2026-12-21",
-      "agency": "Chicago Department of Public Health",
-      "status": "Pass",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648490",
-      "grossestDetail": "MUST REMOVE CLUTTER AND UNNECESSARY ITEMS TO PREVENT RODENT HARBORAGE.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "chicago|pete's fresh supermarket|2526 w cermak rd, chicago, il, 60608|2026-12-21|",
-      "rank": 61,
+      "rank": 60,
       "case": "PETE'S FRESH SUPERMARKET",
       "score": 79,
       "section": "The Vermin Wire",
@@ -1224,6 +1204,26 @@ window.VIOLATION_DESK_DATA = {
       "status": "Pass",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648450",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED SOME RODENT BOX TRAPS IN NEED OF ATTENTION.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|white castle #23|3212 w addison st, chicago, il, 60618|2026-12-21|",
+      "rank": 61,
+      "case": "WHITE CASTLE #23",
+      "score": 79,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "3212 W ADDISON ST, CHICAGO, IL, 60618",
+      "inspectionDate": "2026-12-21",
+      "agency": "Chicago Department of Public Health",
+      "status": "Pass",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648490",
+      "grossestDetail": "MUST REMOVE CLUTTER AND UNNECESSARY ITEMS TO PREVENT RODENT HARBORAGE.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -1252,17 +1252,37 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|neiberhud|107, thompson street, manhattan, 10012|2026-12-21|",
+      "id": "nyc|supreme diner|82-65, parsons boulevard, queens, 11432|2026-12-21|",
       "rank": 63,
-      "case": "NEIBERHUD",
+      "case": "SUPREME DINER",
       "score": 78,
       "section": "The Closure Watch",
       "violationType": "Sewage / wastewater",
-      "location": "107, THOMPSON STREET, Manhattan, 10012",
+      "location": "82-65, PARSONS BOULEVARD, Queens, 11432",
       "inspectionDate": "2026-12-21",
       "agency": "NYC Department of Health and Mental Hygiene",
       "status": "Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50166072",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50066987",
+      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|calaveras corner|936, amsterdam avenue, manhattan, 10025|2026-12-21|",
+      "rank": 64,
+      "case": "CALAVERAS CORNER",
+      "score": 78,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "936, AMSTERDAM AVENUE, Manhattan, 10025",
+      "inspectionDate": "2026-12-21",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50106065",
       "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
@@ -1273,7 +1293,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "nyc|cafe one|1619, amsterdam avenue, manhattan, 10031|2026-12-21|",
-      "rank": 64,
+      "rank": 65,
       "case": "CAFE ONE",
       "score": 78,
       "section": "The Closure Watch",
@@ -1292,18 +1312,38 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|salsa pizzeria|63-118, woodhaven boulevard, queens, 11374|2026-12-21|",
-      "rank": 65,
-      "case": "SALSA PIZZERIA",
+      "id": "chicago|cilantro authentic thai food|1509 w devon ave, chicago, il, 60660|2026-12-22|",
+      "rank": 66,
+      "case": "CILANTRO AUTHENTIC THAI FOOD",
       "score": 78,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "63-118, WOODHAVEN BOULEVARD, Queens, 11374",
-      "inspectionDate": "2026-12-21",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50165752",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "1509 W DEVON AVE, CHICAGO, IL, 60660",
+      "inspectionDate": "2026-12-22",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648529",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: NOTED OVER 50 MICE DROPPINGS ON FLOOR ALONG WALL BASE AND SHLVES AT THE BASEMENT DRY STORAGE AREA AND AT THE FRONT WAITERS STATION.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "chicago|kraken sushi & beyond|4022 n western ave, chicago, il, 60618|2026-12-22|",
+      "rank": 67,
+      "case": "KRAKEN SUSHI & BEYOND",
+      "score": 78,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "4022 N WESTERN AVE, CHICAGO, IL, 60618",
+      "inspectionDate": "2026-12-22",
+      "agency": "Chicago Department of Public Health",
+      "status": "Fail",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2648541",
+      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED EVIDENCE OF FLYING INSECTS ON PREMISES.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -1313,7 +1353,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|uo sushi|2945 n milwaukee ave, chicago, il, 60618|2026-12-21|",
-      "rank": 66,
+      "rank": 68,
       "case": "UO SUSHI",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1333,7 +1373,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|zo zaap|3732-3734 w irving park rd, chicago, il, 60618|2026-12-18|",
-      "rank": 67,
+      "rank": 69,
       "case": "ZO ZAAP",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1353,7 +1393,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|creative little ones child care, inc|358-370 e 71st st, chicago, il, 60619|2026-12-16|",
-      "rank": 68,
+      "rank": 70,
       "case": "CREATIVE LITTLE ONES CHILD CARE, INC",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1373,7 +1413,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|little caesars pizza|7902 s exchange ave, chicago, il, 60617|2026-12-11|",
-      "rank": 69,
+      "rank": 71,
       "case": "LITTLE CAESARS PIZZA",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1392,28 +1432,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|chicago waffles ls|4768 n lincoln ave, chicago, il, 60625|2026-12-10|",
-      "rank": 70,
-      "case": "CHICAGO WAFFLES LS",
-      "score": 78,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "4768 N LINCOLN AVE, CHICAGO, IL, 60625",
-      "inspectionDate": "2026-12-10",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647948",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED 10 RAT DROPPINGS ON THE FLOOR OF THE BASEMENT STORAGE ROOM IN THE CORNERS ALONG THE WALLS BY THE CHEST FREEZERS.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "chicago|wing wah lau|4340 s archer ave, chicago, il, 60632|2026-12-03|",
-      "rank": 71,
+      "rank": 72,
       "case": "WING WAH LAU",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1433,7 +1453,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|ann's bakery inc|2152-2158 w chicago ave, chicago, il, 60622|2026-12-02|",
-      "rank": 72,
+      "rank": 73,
       "case": "ANN'S BAKERY INC",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1453,7 +1473,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|pete's market #4|5838 s pulaski rd, chicago, il, 60629|2026-12-02|",
-      "rank": 73,
+      "rank": 74,
       "case": "PETE'S MARKET #4",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1473,7 +1493,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|edible arrangements|1212 w taylor st, chicago, il, 60607|2026-12-01|",
-      "rank": 74,
+      "rank": 75,
       "case": "EDIBLE ARRANGEMENTS",
       "score": 78,
       "section": "The Closure Watch",
@@ -1493,7 +1513,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|el buen valle restaurant|4114 w north ave, chicago, il, 60639|2026-11-27|",
-      "rank": 75,
+      "rank": 76,
       "case": "EL BUEN VALLE RESTAURANT",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1513,7 +1533,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|jesses place restaurant|3304 w 55th st, chicago, il, 60632|2026-11-27|",
-      "rank": 76,
+      "rank": 77,
       "case": "JESSES PLACE RESTAURANT",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1533,7 +1553,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "chicago|local market|2101 e 71st st, chicago, il, 60649|2026-11-25|",
-      "rank": 77,
+      "rank": 78,
       "case": "LOCAL MARKET",
       "score": 78,
       "section": "The Vermin Wire",
@@ -1544,26 +1564,6 @@ window.VIOLATION_DESK_DATA = {
       "status": "Fail",
       "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647291",
       "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED EVIDENCE OF RODENT ACTIVITY ON THE PREMISES.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "chicago|a.p. deli inc. xi|1759 e 75th st, chicago, il, 60649|2026-11-24|",
-      "rank": 78,
-      "case": "A.P. DELI INC. XI",
-      "score": 78,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "1759 E 75TH ST, CHICAGO, IL, 60649",
-      "inspectionDate": "2026-11-24",
-      "agency": "Chicago Department of Public Health",
-      "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647229",
-      "grossestDetail": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED - Comments: OBSERVED THE OUTSIDE DUMPSTER NOT MAINTAINED, NOTED DUMPSTER OVER FLOWING WITH GARBAGE,TRASH AND BOXES PREVENTING PROPER LID CLOSURE AND PROVIDING POSSIBLE FOOD SOURCE FOR RODENTS.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -1592,38 +1592,18 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "chicago|mohsen food mart inc|4156 w cermak rd, chicago, il, 60623|2026-11-23|",
+      "id": "chicago|a.p. deli inc. xi|1759 e 75th st, chicago, il, 60649|2026-11-24|",
       "rank": 80,
-      "case": "MOHSEN FOOD MART INC",
+      "case": "A.P. DELI INC. XI",
       "score": 78,
       "section": "The Vermin Wire",
-      "violationType": "Roaches / cockroaches",
-      "location": "4156 W CERMAK RD, CHICAGO, IL, 60623",
-      "inspectionDate": "2026-11-23",
+      "violationType": "Rodents / vermin",
+      "location": "1759 E 75TH ST, CHICAGO, IL, 60649",
+      "inspectionDate": "2026-11-24",
       "agency": "Chicago Department of Public Health",
       "status": "Fail",
-      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647153",
-      "grossestDetail": "INSECTS, RODENTS, & ANIMALS NOT PRESENT - Comments: OBSERVED THREE LIVE ROACHES CRAWLING ON 3-COMPARTMENT SINK, OVER 60 MICE DROPPINGS SCATTERED ON STAIRWAY AND FLOOR IN BASEMENT.",
-      "producerRecommendation": "Full segment candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|king's chef chinese restaurant|1095, prospect avenue, bronx, 10459|2026-12-23|",
-      "rank": 81,
-      "case": "KING'S CHEF CHINESE RESTAURANT",
-      "score": 76,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "1095, PROSPECT AVENUE, Bronx, 10459",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50058345",
-      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
+      "officialRecord": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2647229",
+      "grossestDetail": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED - Comments: OBSERVED THE OUTSIDE DUMPSTER NOT MAINTAINED, NOTED DUMPSTER OVER FLOWING WITH GARBAGE,TRASH AND BOXES PREVENTING PROPER LID CLOSURE AND PROVIDING POSSIBLE FOOD SOURCE FOR RODENTS.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -1633,7 +1613,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "nyc|hot space szechwan restaurant|774, 51 street, brooklyn, 11220|2026-12-23|",
-      "rank": 82,
+      "rank": 81,
       "case": "HOT SPACE SZECHWAN RESTAURANT",
       "score": 76,
       "section": "The Vermin Wire",
@@ -1643,6 +1623,26 @@ window.VIOLATION_DESK_DATA = {
       "agency": "NYC Department of Health and Mental Hygiene",
       "status": "Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50056819",
+      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|king's chef chinese restaurant|1095, prospect avenue, bronx, 10459|2026-12-23|",
+      "rank": 82,
+      "case": "KING'S CHEF CHINESE RESTAURANT",
+      "score": 76,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "1095, PROSPECT AVENUE, Bronx, 10459",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50058345",
       "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
@@ -1672,17 +1672,57 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|baya bar|6305, avenue n, brooklyn, 11234|2026-12-21|",
+      "id": "nyc|aged|107-02, 70 road, queens, 11375|2026-12-21|",
       "rank": 84,
-      "case": "BAYA BAR",
+      "case": "AGED",
       "score": 76,
       "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "6305, AVENUE N, Brooklyn, 11234",
+      "violationType": "Roaches / cockroaches",
+      "location": "107-02, 70 ROAD, Queens, 11375",
       "inspectionDate": "2026-12-21",
       "agency": "NYC Department of Health and Mental Hygiene",
       "status": "Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50095291",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50145879",
+      "grossestDetail": "Live roaches in facility's food or non-food area.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|neiberhud|107, thompson street, manhattan, 10012|2026-12-21|",
+      "rank": 85,
+      "case": "NEIBERHUD",
+      "score": 76,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "107, THOMPSON STREET, Manhattan, 10012",
+      "inspectionDate": "2026-12-21",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50166072",
+      "grossestDetail": "Evidence of rats or live rats in establishment's food or non-food areas.",
+      "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|levant|25-64, steinway street, queens, 11103|2026-12-21|",
+      "rank": 86,
+      "case": "LEVANT",
+      "score": 76,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "25-64, STEINWAY STREET, Queens, 11103",
+      "inspectionDate": "2026-12-21",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50155128",
       "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
       "producerRecommendation": "Full segment candidate",
       "followUp": [
@@ -1692,19 +1732,39 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|uno mexican grill|256-31, union turnpike, queens, 11004|2026-12-21|",
-      "rank": 85,
-      "case": "UNO MEXICAN GRILL",
+      "id": "nyc|puerta del sol|1550, bay ridge avenue, brooklyn, 11219|2026-12-21|",
+      "rank": 87,
+      "case": "PUERTA DEL SOL",
       "score": 76,
       "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "256-31, UNION TURNPIKE, Queens, 11004",
+      "violationType": "Roaches / cockroaches",
+      "location": "1550, BAY RIDGE AVENUE, Brooklyn, 11219",
       "inspectionDate": "2026-12-21",
       "agency": "NYC Department of Health and Mental Hygiene",
       "status": "Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50151629",
-      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50036006",
+      "grossestDetail": "Live roaches in facility's food or non-food area.",
       "producerRecommendation": "Full segment candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|lin & daughters|181, west    4 street, manhattan, 10014|2026-12-23|",
+      "rank": 88,
+      "case": "LIN & DAUGHTERS",
+      "score": 69,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "181, WEST    4 STREET, Manhattan, 10014",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50128942",
+      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
       "followUp": [
         "Confirm current operating status.",
         "Check reinspection or reopening status.",
@@ -1713,15 +1773,15 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "nyc|subway|1613, 2 avenue, manhattan, 10028|2026-12-23|",
-      "rank": 86,
+      "rank": 89,
       "case": "SUBWAY",
-      "score": 72,
+      "score": 69,
       "section": "The Closure Watch",
       "violationType": "Sewage / wastewater",
       "location": "1613, 2 AVENUE, Manhattan, 10028",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
+      "status": "Critical; Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50038715",
       "grossestDetail": "Evidence of rats or live rats in establishment's food or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
@@ -1733,7 +1793,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "nyc|little caesars|146-05, jamaica avenue, queens, 11435|2026-12-21|",
-      "rank": 87,
+      "rank": 90,
       "case": "LITTLE CAESARS",
       "score": 69,
       "section": "The Closure Watch",
@@ -1741,7 +1801,7 @@ window.VIOLATION_DESK_DATA = {
       "location": "146-05, JAMAICA AVENUE, Queens, 11435",
       "inspectionDate": "2026-12-21",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
+      "status": "Critical; Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41571471",
       "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
@@ -1752,16 +1812,96 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|estelle's/gansevoort rooftop/saishin|18, 9th ave, manhattan, 10014|2026-12-23|",
-      "rank": 88,
+      "id": "nyc|bk hand pulled noodles|238, flatbush avenue, brooklyn, 11217|2026-12-26|",
+      "rank": 91,
+      "case": "BK HAND PULLED NOODLES",
+      "score": 66,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "238, FLATBUSH AVENUE, Brooklyn, 11217",
+      "inspectionDate": "2026-12-26",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50187794",
+      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|caribbean kulture|77-20, 21 avenue, queens, 11370|2026-12-23|",
+      "rank": 92,
+      "case": "CARIBBEAN KULTURE",
+      "score": 66,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "77-20, 21 AVENUE, Queens, 11370",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50163363",
+      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|mikado|800, lexington avenue, manhattan, 10065|2026-12-23|",
+      "rank": 93,
+      "case": "MIKADO",
+      "score": 66,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "800, LEXINGTON AVENUE, Manhattan, 10065",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50150308",
+      "grossestDetail": "Evidence of rats or live rats in establishment's food or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|mictlan mexico|17, orchard street, manhattan, 10002|2026-12-23|",
+      "rank": 94,
+      "case": "MICTLAN MEXICO",
+      "score": 66,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "17, ORCHARD STREET, Manhattan, 10002",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50110183",
+      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|estelle's/gansevoort rooftop/saishin|18, 9 avenue, manhattan, 10014|2026-12-23|",
+      "rank": 95,
       "case": "ESTELLE'S/GANSEVOORT ROOFTOP/SAISHIN",
       "score": 66,
       "section": "The Closure Watch",
       "violationType": "Sewage / wastewater",
-      "location": "18, 9TH AVE, Manhattan, 10014",
+      "location": "18, 9 AVENUE, Manhattan, 10014",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
+      "status": "Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50181562",
       "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
@@ -1772,18 +1912,18 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|hama|11, west   51 street, manhattan, 10019|2026-12-23|",
-      "rank": 89,
-      "case": "HAMA",
+      "id": "nyc|three legged cat|142, waterbury street, brooklyn, 11206|2026-12-23|",
+      "rank": 96,
+      "case": "THREE LEGGED CAT",
       "score": 66,
-      "section": "The Vermin Wire",
-      "violationType": "Roaches / cockroaches",
-      "location": "11, WEST   51 STREET, Manhattan, 10019",
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "142, WATERBURY STREET, Brooklyn, 11206",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50032794",
-      "grossestDetail": "Live roaches in facility's food or non-food area.",
+      "status": "Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50149662",
+      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
       "followUp": [
         "Confirm current operating status.",
@@ -1792,17 +1932,17 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|sugoi ramen & izakaya|1621, lexington avenue, manhattan, 10029|2026-12-23|",
-      "rank": 90,
-      "case": "SUGOI RAMEN & IZAKAYA",
+      "id": "nyc|fabrique|550, 5 avenue, manhattan, 10036|2026-12-23|",
+      "rank": 97,
+      "case": "FABRIQUE",
       "score": 66,
       "section": "The Closure Watch",
       "violationType": "Sewage / wastewater",
-      "location": "1621, LEXINGTON AVENUE, Manhattan, 10029",
+      "location": "550, 5 AVENUE, Manhattan, 10036",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50180409",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50150049",
       "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
       "followUp": [
@@ -1813,7 +1953,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "nyc|shaxian snacks|94, east broadway, manhattan, 10002|2026-12-23|",
-      "rank": 91,
+      "rank": 98,
       "case": "SHAXIAN SNACKS",
       "score": 66,
       "section": "The Vermin Wire",
@@ -1821,7 +1961,7 @@ window.VIOLATION_DESK_DATA = {
       "location": "94, EAST BROADWAY, Manhattan, 10002",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
+      "status": "Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50178667",
       "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
@@ -1832,28 +1972,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|taqueria diana|524, 9 avenue, manhattan, 10018|2026-12-23|",
-      "rank": 92,
-      "case": "TAQUERIA DIANA",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "524, 9 AVENUE, Manhattan, 10018",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50045884",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "nyc|tenten|119, baxter street, manhattan, 10013|2026-12-23|",
-      "rank": 93,
+      "rank": 99,
       "case": "TENTEN",
       "score": 66,
       "section": "The Closure Watch",
@@ -1872,108 +1992,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|kay kreyol|294, rogers avenue, brooklyn, 11225|2026-12-23|",
-      "rank": 94,
-      "case": "KAY KREYOL",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "294, ROGERS AVENUE, Brooklyn, 11225",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50179465",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|brasserie toast cafe|968, avenue of the americas, manhattan, 10018|2026-12-23|",
-      "rank": 95,
-      "case": "BRASSERIE TOAST CAFE",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "968, AVENUE OF THE AMERICAS, Manhattan, 10018",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50075440",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|lin & daughters|181, w 4th st, manhattan, 10014|2026-12-23|",
-      "rank": 96,
-      "case": "LIN & DAUGHTERS",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "181, W 4TH ST, Manhattan, 10014",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50128942",
-      "grossestDetail": "Establishment is not free of harborage or conditions conducive to rodents, insects or other pests.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|italian touch pizzeria|11, holden boulevard, staten island, 10314|2026-12-23|",
-      "rank": 97,
-      "case": "ITALIAN TOUCH PIZZERIA",
-      "score": 66,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "11, HOLDEN BOULEVARD, Staten Island, 10314",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50151343",
-      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|mikado|800, lexington avenue, manhattan, 10065|2026-12-23|",
-      "rank": 98,
-      "case": "MIKADO",
-      "score": 66,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "800, LEXINGTON AVENUE, Manhattan, 10065",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50150308",
-      "grossestDetail": "Evidence of rats or live rats in establishment's food or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "nyc|10th avenue cookshop|156, 10 avenue, manhattan, 10011|2026-12-23|",
-      "rank": 99,
+      "rank": 100,
       "case": "10TH AVENUE COOKSHOP",
       "score": 66,
       "section": "The Closure Watch",
@@ -1981,7 +2001,7 @@ window.VIOLATION_DESK_DATA = {
       "location": "156, 10 AVENUE, Manhattan, 10011",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
+      "status": "Critical; Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41092609",
       "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
@@ -1992,48 +2012,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|chelsea bell|260, west   26 street, manhattan, 10001|2026-12-23|",
-      "rank": 100,
-      "case": "CHELSEA BELL",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "260, WEST   26 STREET, Manhattan, 10001",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50059367",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|hummus kitchen|1613, 2 avenue, manhattan, 10028|2026-12-23|",
-      "rank": 101,
-      "case": "HUMMUS KITCHEN",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "1613, 2 AVENUE, Manhattan, 10028",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50037658",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "nyc|china wok|1486, williamsbridge road, bronx, 10461|2026-12-23|",
-      "rank": 102,
+      "rank": 101,
       "case": "China Wok",
       "score": 66,
       "section": "The Closure Watch",
@@ -2052,68 +2032,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "nyc|caribbean kulture|77-20, 21 avenue, queens, 11370|2026-12-23|",
-      "rank": 103,
-      "case": "CARIBBEAN KULTURE",
-      "score": 66,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "77-20, 21 AVENUE, Queens, 11370",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50163363",
-      "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|printers alley|215, west   40 street, manhattan, 10018|2026-12-23|",
-      "rank": 104,
-      "case": "PRINTERS ALLEY",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "215, WEST   40 STREET, Manhattan, 10018",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50052865",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "nyc|fabrique|550, 5 avenue, manhattan, 10036|2026-12-23|",
-      "rank": 105,
-      "case": "FABRIQUE",
-      "score": 66,
-      "section": "The Closure Watch",
-      "violationType": "Sewage / wastewater",
-      "location": "550, 5 AVENUE, Manhattan, 10036",
-      "inspectionDate": "2026-12-23",
-      "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Not Critical",
-      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50150049",
-      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "nyc|lian jiang|88, division street, manhattan, 10002|2026-12-23|",
-      "rank": 106,
+      "rank": 102,
       "case": "LIAN JIANG",
       "score": 66,
       "section": "The Vermin Wire",
@@ -2123,6 +2043,46 @@ window.VIOLATION_DESK_DATA = {
       "agency": "NYC Department of Health and Mental Hygiene",
       "status": "Critical; Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50058195",
+      "grossestDetail": "Establishment is not free of harborage or conditions conducive to rodents, insects or other pests.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|nancy whiskey pub|1, lispenard street, manhattan, 10013|2026-12-23|",
+      "rank": 103,
+      "case": "NANCY WHISKEY PUB",
+      "score": 66,
+      "section": "The Vermin Wire",
+      "violationType": "Roaches / cockroaches",
+      "location": "1, LISPENARD STREET, Manhattan, 10013",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40365968",
+      "grossestDetail": "Establishment is not free of harborage or conditions conducive to rodents, insects or other pests.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|mta maspeth cafeteria|48-05, grand avenue, queens, 11378|2026-12-23|",
+      "rank": 104,
+      "case": "MTA MASPETH CAFETERIA",
+      "score": 66,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "48-05, GRAND AVENUE, Queens, 11378",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50153472",
       "grossestDetail": "Evidence of mice or live mice in establishment's food or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
       "followUp": [
@@ -2133,7 +2093,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "nyc|brine|106, 8 avenue, manhattan, 10011|2026-12-23|",
-      "rank": 107,
+      "rank": 105,
       "case": "BRINE",
       "score": 66,
       "section": "The Closure Watch",
@@ -2141,8 +2101,48 @@ window.VIOLATION_DESK_DATA = {
       "location": "106, 8 AVENUE, Manhattan, 10011",
       "inspectionDate": "2026-12-23",
       "agency": "NYC Department of Health and Mental Hygiene",
-      "status": "Critical; Not Critical",
+      "status": "Not Critical",
       "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50080158",
+      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|crown fried chicken, pizza & coffee shop|3149, fulton street, brooklyn, 11208|2026-12-23|",
+      "rank": 106,
+      "case": "CROWN FRIED CHICKEN, PIZZA & COFFEE SHOP",
+      "score": 66,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "3149, FULTON STREET, Brooklyn, 11208",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50138019",
+      "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "nyc|hummus kitchen|1613, 2 avenue, manhattan, 10028|2026-12-23|",
+      "rank": 107,
+      "case": "HUMMUS KITCHEN",
+      "score": 66,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "1613, 2 AVENUE, Manhattan, 10028",
+      "inspectionDate": "2026-12-23",
+      "agency": "NYC Department of Health and Mental Hygiene",
+      "status": "Critical; Not Critical",
+      "officialRecord": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50037658",
       "grossestDetail": "Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment\u2019s food and/or non-food areas.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
       "followUp": [
@@ -3252,68 +3252,8 @@ window.VIOLATION_DESK_DATA = {
       ]
     },
     {
-      "id": "mecklenburg_county|market express #17385|5600 brookshire bv b\n \ncharlotte, nc 28216|9/29/2026|20600110617",
-      "rank": 163,
-      "case": "MARKET EXPRESS #17385",
-      "score": 73,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "5600 BROOKSHIRE BV B\n \nCHARLOTTE, NC 28216",
-      "inspectionDate": "9/29/2026",
-      "agency": "Mecklenburg County Health Department",
-      "status": "Score 93 / Grade A",
-      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
-      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-202.13 Properly locate mechanical insect control devices.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "mecklenburg_county|jersey mikes subs|20601 torrence chapel rd suite 111\n \ncornelius, nc 28031|9/29/2026|2060017094",
-      "rank": 164,
-      "case": "JERSEY MIKES SUBS",
-      "score": 73,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "20601 TORRENCE CHAPEL RD SUITE 111\n \nCORNELIUS, NC 28031",
-      "inspectionDate": "9/29/2026",
-      "agency": "Mecklenburg County Health Department",
-      "status": "Score 96.50 / Grade A",
-      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
-      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
-      "id": "mecklenburg_county|sip happens bar and grill|128 brevard ct \n \ncharlotte, nc 28202|9/29/2026|20600110845",
-      "rank": 165,
-      "case": "SIP HAPPENS BAR AND GRILL",
-      "score": 73,
-      "section": "The Vermin Wire",
-      "violationType": "Rodents / vermin",
-      "location": "128 BREVARD CT \n \nCHARLOTTE, NC 28202",
-      "inspectionDate": "9/29/2026",
-      "agency": "Mecklenburg County Health Department",
-      "status": "Score 93.50 / Grade A",
-      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
-      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
-      "producerRecommendation": "Quick-hit or watchlist candidate",
-      "followUp": [
-        "Confirm current operating status.",
-        "Check reinspection or reopening status.",
-        "Search for local coverage or a public statement."
-      ]
-    },
-    {
       "id": "mecklenburg_county|tiem co tu tc4|8535 hankins rd ste a\n \ncharlotte, nc 28269|9/16/2026|20600111717",
-      "rank": 166,
+      "rank": 163,
       "case": "TIEM CO TU TC4",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3333,7 +3273,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|bisonte pizza co|8133 ardrey kell rd ste 103\n \ncharlotte, nc 28277|8/3/2026|20600110448",
-      "rank": 167,
+      "rank": 164,
       "case": "BISONTE PIZZA CO",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3353,7 +3293,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|las meras tortas|14601 statesville rd \n \nhuntersville, nc 28078|8/27/2026|2060018301",
-      "rank": 168,
+      "rank": 165,
       "case": "LAS MERAS TORTAS",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3373,7 +3313,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|american deli|3210 wilkinson bv suite b3\n \ncharlotte, nc 28208|8/27/2026|2060017990",
-      "rank": 169,
+      "rank": 166,
       "case": "AMERICAN DELI",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3393,7 +3333,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|bad daddy's burger bar of ballantyne|15105 john j delaney dr suite a\n \ncharlotte, nc 28277|8/26/2026|2060016560",
-      "rank": 170,
+      "rank": 167,
       "case": "BAD DADDY'S BURGER BAR OF BALLANTYNE",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3413,7 +3353,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|american deli|5700 university pointe bv suite 101\n \ncharlotte, nc 28262|8/25/2026|2060019462",
-      "rank": 171,
+      "rank": 168,
       "case": "AMERICAN DELI",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3433,7 +3373,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|cava|8936 j m keynes dr suite 200\n \ncharlotte, nc 28262|8/17/2026|2060019111",
-      "rank": 172,
+      "rank": 169,
       "case": "CAVA",
       "score": 73,
       "section": "The Vermin Wire",
@@ -3453,7 +3393,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|bamboo garden|231 mt holly-huntersville rd ste 130\n \ncharlotte, nc 28214|9/3/2026|20600110603",
-      "rank": 173,
+      "rank": 170,
       "case": "BAMBOO GARDEN",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3473,7 +3413,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|waffle house #705|6308 banner elk dr \n \ncharlotte, nc 28216|9/25/2026|20600110400",
-      "rank": 174,
+      "rank": 171,
       "case": "WAFFLE HOUSE #705",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3493,7 +3433,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|doubletree suites by hilton charlotte southpark|6300 carnegie bv \n \ncharlotte, nc 28211|9/22/2026|2060018121",
-      "rank": 175,
+      "rank": 172,
       "case": "DOUBLETREE SUITES BY HILTON CHARLOTTE SOUTHPARK",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3513,7 +3453,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|popeyes louisiana kitchen #11520|3318 wilkinson bv \n \ncharlotte, nc 28208|9/21/2026|20600111633",
-      "rank": 176,
+      "rank": 173,
       "case": "POPEYES LOUISIANA KITCHEN #11520",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3533,7 +3473,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|legion brewing|5610 carnegie bv bldg g\n \ncharlotte, nc 28209|9/18/2026|2060019187",
-      "rank": 177,
+      "rank": 174,
       "case": "LEGION BREWING",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3553,7 +3493,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|haraz coffee house university|8320 university executive park dr unit b\n \ncharlotte, nc 28262|9/18/2026|20600111504",
-      "rank": 178,
+      "rank": 175,
       "case": "HARAZ COFFEE HOUSE UNIVERSITY",
       "score": 72,
       "section": "The Closure Watch",
@@ -3573,7 +3513,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|mamas caribbean grill|1504 central av \n \ncharlotte, nc 28205|9/16/2026|2060014677",
-      "rank": 179,
+      "rank": 176,
       "case": "MAMAS CARIBBEAN GRILL",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3593,7 +3533,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|five guys burgers and fries #1990|17078 nat bynum ln suite 1\n \ncornelius, nc 28031|9/16/2026|2060019994",
-      "rank": 180,
+      "rank": 177,
       "case": "FIVE GUYS BURGERS AND FRIES #1990",
       "score": 72,
       "section": "The Closure Watch",
@@ -3613,7 +3553,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|waffle house #61|4739 south bv \n \ncharlotte, nc 28210|9/14/2026|20600110789",
-      "rank": 181,
+      "rank": 178,
       "case": "WAFFLE HOUSE #61",
       "score": 72,
       "section": "The Vermin Wire",
@@ -3633,7 +3573,7 @@ window.VIOLATION_DESK_DATA = {
     },
     {
       "id": "mecklenburg_county|greys diner|3100 the plaza \n \ncharlotte, nc 28205|9/10/2026|20600111618",
-      "rank": 182,
+      "rank": 179,
       "case": "GREYS DINER",
       "score": 72,
       "section": "The Closure Watch",
@@ -3644,6 +3584,66 @@ window.VIOLATION_DESK_DATA = {
       "status": "Score 94.50 / Grade A",
       "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
       "grossestDetail": "4-903.12 Do not store cleaned equipment, utensils, linen in toilet rooms; garbage rooms; mechanical rooms; under sewer lines; under open stairwells; or under other sources of contamination.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "mecklenburg_county|subway #32504|1816 galleria bv suite b\n \ncharlotte, nc 28270|8/7/2026|20600111279",
+      "rank": 180,
+      "case": "SUBWAY #32504",
+      "score": 72,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "1816 GALLERIA BV SUITE B\n \nCHARLOTTE, NC 28270",
+      "inspectionDate": "8/7/2026",
+      "agency": "Mecklenburg County Health Department",
+      "status": "Score 93.50 / Grade A",
+      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
+      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "mecklenburg_county|subway #270|9009 albemarle rd ste 100\n \ncharlotte, nc 28227|8/6/2026|20600111227",
+      "rank": 181,
+      "case": "SUBWAY #270",
+      "score": 72,
+      "section": "The Vermin Wire",
+      "violationType": "Rodents / vermin",
+      "location": "9009 ALBEMARLE RD STE 100\n \nCHARLOTTE, NC 28227",
+      "inspectionDate": "8/6/2026",
+      "agency": "Mecklenburg County Health Department",
+      "status": "Score 93.50 / Grade A",
+      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
+      "grossestDetail": "38 - Insects & rodents not present; no unauthorized animals: 6-501.111 Keep the premises free of insects, rodents, and other pests.",
+      "producerRecommendation": "Quick-hit or watchlist candidate",
+      "followUp": [
+        "Confirm current operating status.",
+        "Check reinspection or reopening status.",
+        "Search for local coverage or a public statement."
+      ]
+    },
+    {
+      "id": "mecklenburg_county|hilltop coffee|10227 mallard creek rd ste a\n \ncharlotte, nc 28262|8/6/2026|20600111696",
+      "rank": 182,
+      "case": "HILLTOP COFFEE",
+      "score": 72,
+      "section": "The Closure Watch",
+      "violationType": "Sewage / wastewater",
+      "location": "10227 MALLARD CREEK RD STE A\n \nCHARLOTTE, NC 28262",
+      "inspectionDate": "8/6/2026",
+      "agency": "Mecklenburg County Health Department",
+      "status": "Score 99.50 / Grade A",
+      "officialRecord": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
+      "grossestDetail": "Repair rinser and remove wastewater.",
       "producerRecommendation": "Quick-hit or watchlist candidate",
       "followUp": [
         "Confirm current operating status.",
