@@ -1,9 +1,9 @@
 {
-  "capturedAt": "2026-12-31T17:21:32+00:00",
+  "capturedAt": "2027-01-01T17:36:06+00:00",
   "source": "Mecklenburg County Public Health Inspections",
   "sourceUrl": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60",
   "lookbackDays": 45,
-  "newOrUpdatedRows": 109,
+  "newOrUpdatedRows": 108,
   "rows": [
     {
       "search_label": "grade_b_restaurants",
@@ -153267,7 +153267,7 @@
       "grade": "B",
       "inspector_id": "3528",
       "first_seen": "2026-12-07T23:01:12+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "If establishment wishes to receive a regrade, please call MCHD at 980-314-1620",
       "violations": [
         {
@@ -154731,7 +154731,7 @@
       "grade": "B",
       "inspector_id": "1926",
       "first_seen": "2026-12-05T18:10:47+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -155980,8 +155980,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl06",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl06$ViolationDetails",
+      "row_control": "ctl08",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl08$ViolationDetails",
       "inspection_date": "12/31/2026",
       "facility_name": "WATERBEAN METROPOLITAN",
       "address": "1111 METROPOLITAN AV B3\n \nCHARLOTTE, NC 28204",
@@ -155991,7 +155991,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "REHS observed facility storing and selling raw shell eggs during inspection. Facility\u2019s permit prohibits the sale of raw proteins. Removal of raw shell eggs from menu necessary.",
       "violations": [
         {
@@ -156082,8 +156082,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl05",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl05$ViolationDetails",
+      "row_control": "ctl07",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl07$ViolationDetails",
       "inspection_date": "12/31/2026",
       "facility_name": "PULP JUICE AND SMOOTHIE BAR",
       "address": "9623 BAILEY RD UNIT 105\n \nCORNELIUS, NC 28031",
@@ -156093,7 +156093,7 @@
       "grade": "A",
       "inspector_id": "3023",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Establishment uses several approved additives",
       "violations": [
         {
@@ -156157,8 +156157,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl04",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl04$ViolationDetails",
+      "row_control": "ctl06",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl06$ViolationDetails",
       "inspection_date": "12/31/2026",
       "facility_name": "PALM BERRIES",
       "address": "1111 METROPOLITAN AV SUITE 150\n \nCHARLOTTE, NC 28204",
@@ -156168,7 +156168,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Collagen requirements include: \n- Only purchase a product that is from an FDA listed/inspected company. \n- Only purchase products that are intended to go into smoothies. FDA requires products must be used as the manufacturer intended.\n- Only purchase a product where collagen is the only ingredient listed. If there are other ingredients listed along with the beef collagen in the ingredient list, further review may be necessary prior to use.\nTo find approved additive brands, search by brand name using the following link:\nhttps://datadashboard.fda.gov/oii/index.htm#fser",
       "violations": [
         {
@@ -156250,8 +156250,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl03",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl03$ViolationDetails",
+      "row_control": "ctl05",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl05$ViolationDetails",
       "inspection_date": "12/31/2026",
       "facility_name": "LA PANADERIA",
       "address": "11229 E INDEPENDENCE BV STE F\n \nMATTHEWS, NC 28105",
@@ -156261,7 +156261,7 @@
       "grade": "A",
       "inspector_id": "2882",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -156316,8 +156316,119 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl02",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl02$ViolationDetails",
+      "row_control": "ctl04",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl04$ViolationDetails",
+      "inspection_date": "12/31/2026",
+      "facility_name": "JERSEY MIKES SUBS # 3194",
+      "address": "7741 COLONY RD STE A6\n \nCHARLOTTE, NC 28226",
+      "state_id": "2060019789",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "94",
+      "grade": "A",
+      "inspector_id": "1774",
+      "first_seen": "2027-01-01T17:36:06+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [
+        {
+          "item": "6",
+          "demerits": "0.50",
+          "description": "Proper eating, tasting, drinking or tobacco use",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "2-401.11 (A) Employees shall eat, drink, or use any form of tobacco only in designated areas where the contamination of exposed food, clean equipment and utensils, and other items needing protection can not result. Observed Gatorade sitting on boxes of chips."
+        },
+        {
+          "item": "8",
+          "demerits": "2",
+          "description": "Hands clean & properly washed",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "2-301.14 (A) Wash hands after touching bare human body parts other than clean hands and clean, exposed portions of arms.- P. Observed staff not wash hands after rubbing face and before putting on gloves to make food\n2-301.14 Wash hands before engaging in food preparation including working with exposed food, clean equipment and utensils, and unwrapped single service and single use articles. -P Observed staff come into kitchen for shift and not wash hands before touching items and handing a customer a sandwich.\nCDI-\nEHS interceded both times and staff washed hands. PIC needs to provide training on when to wash hands."
+        },
+        {
+          "item": "10",
+          "demerits": "1",
+          "description": "Handwashing sinks supplied & accessible",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "6-301.12 Provide paper towels or approved alternative for hand drying at each handsink. -Pf. Observed no paper towels at back hand sink. CDI-towels provided"
+        },
+        {
+          "item": "15",
+          "demerits": "0",
+          "description": "Food separated & protected",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-302.11(A)(8) Separate unwashed produce from ready-to-eat foods. Observed unwashed produce stored above RTE foods. CDI-WIC rearranged\n\n\nFor more information on food storage order please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation"
+        },
+        {
+          "item": "22",
+          "demerits": "0",
+          "description": "Proper cold holding temperatures",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-501.16(A)(2) Maintain TCS foods in cold holding at 41F or less. -P Repeat- Observed shredded lettuce stored in a shallow pan at back prep area >41F. CDI-lettuce put back into WIC to cool. CDI-new lettuce brought out and put in a deeper pan. De-escalation of points due to 1 item and it small procedural error as opposed to coolers not working.\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ ."
+        },
+        {
+          "item": "23",
+          "demerits": "1.50",
+          "description": "Proper date marking & disposition",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) Observed prosciuttini ham date marked 12/21. Should have been discarded 12/27. CDI-discarded\n\n\n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs ."
+        },
+        {
+          "item": "45",
+          "demerits": "0",
+          "description": "Single-use & single-service articles: properly stored & used",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-903.11(A)(C) Store single-use and single-service articles in a clean, dry location; where they are not exposed to splash, dust, or other contamination; and at least 6 inches above the floor. Observed tea tops stored in drawer with tools and other misc. items."
+        },
+        {
+          "item": "47",
+          "demerits": "0.50",
+          "description": "Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "Yes",
+          "comments": "4-202.11 Multiuse food contact surfaces shall be smooth, free of open seams, cracks, chips, pits, sharp internal angles, crevices and assembled to allow access to clean. -Pf. Observed cracked lids on thicker dressing/sauce squeeze bottles. Discard tops and find tops with larger openings. Verification Required\n4-501.11 Maintain equipment in good repair. Observed worn/torn speed rack cover."
+        },
+        {
+          "item": "49",
+          "demerits": "0.50",
+          "description": "Non-food contact surfaces clean",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues. Observed detail cleaning needed in kitchen and food prep areas that have become greasy."
+        },
+        {
+          "item": "55",
+          "demerits": "0",
+          "description": "Physical facilities installed, maintained & clean",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "6-501.12 Floors, walls, ceilings including the attachments such as soap, towel dispensers; light fixtures; and heat/ac vent covers shall be clean. Caution should be used to minimize food exposure. Observed flooring with debris build-up under shelving and along baseboards."
+        }
+      ],
+      "violation_text": "6 - Proper eating, tasting, drinking or tobacco use: 2-401.11 (A) Employees shall eat, drink, or use any form of tobacco only in designated areas where the contamination of exposed food, clean equipment and utensils, and other items needing protection can not result. Observed Gatorade sitting on boxes of chips.\n\n8 - Hands clean & properly washed: 2-301.14 (A) Wash hands after touching bare human body parts other than clean hands and clean, exposed portions of arms.- P. Observed staff not wash hands after rubbing face and before putting on gloves to make food\n2-301.14 Wash hands before engaging in food preparation including working with exposed food, clean equipment and utensils, and unwrapped single service and single use articles. -P Observed staff come into kitchen for shift and not wash hands before touching items and handing a customer a sandwich.\nCDI-\nEHS interceded both times and staff washed hands. PIC needs to provide training on when to wash hands.\n\n10 - Handwashing sinks supplied & accessible: 6-301.12 Provide paper towels or approved alternative for hand drying at each handsink. -Pf. Observed no paper towels at back hand sink. CDI-towels provided\n\n15 - Food separated & protected: 3-302.11(A)(8) Separate unwashed produce from ready-to-eat foods. Observed unwashed produce stored above RTE foods. CDI-WIC rearranged\n\n\nFor more information on food storage order please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation\n\n22 - Proper cold holding temperatures: 3-501.16(A)(2) Maintain TCS foods in cold holding at 41F or less. -P Repeat- Observed shredded lettuce stored in a shallow pan at back prep area >41F. CDI-lettuce put back into WIC to cool. CDI-new lettuce brought out and put in a deeper pan. De-escalation of points due to 1 item and it small procedural error as opposed to coolers not working.\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ .\n\n23 - Proper date marking & disposition: 3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) Observed prosciuttini ham date marked 12/21. Should have been discarded 12/27. CDI-discarded\n\n\n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n\n45 - Single-use & single-service articles: properly stored & used: 4-903.11(A)(C) Store single-use and single-service articles in a clean, dry location; where they are not exposed to splash, dust, or other contamination; and at least 6 inches above the floor. Observed tea tops stored in drawer with tools and other misc. items.\n\n47 - Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used: 4-202.11 Multiuse food contact surfaces shall be smooth, free of open seams, cracks, chips, pits, sharp internal angles, crevices and assembled to allow access to clean. -Pf. Observed cracked lids on thicker dressing/sauce squeeze bottles. Discard tops and find tops with larger openings. Verification Required\n4-501.11 Maintain equipment in good repair. Observed worn/torn speed rack cover.\n\n49 - Non-food contact surfaces clean: 4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues. Observed detail cleaning needed in kitchen and food prep areas that have become greasy.\n\n55 - Physical facilities installed, maintained & clean: 6-501.12 Floors, walls, ceilings including the attachments such as soap, towel dispensers; light fixtures; and heat/ac vent covers shall be clean. Caution should be used to minimize food exposure. Observed flooring with debris build-up under shelving and along baseboards.",
+      "result": "Score 94 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl03",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl03$ViolationDetails",
       "inspection_date": "12/31/2026",
       "facility_name": "DIVE N",
       "address": "109 N POLK ST \n \nPINEVILLE, NC 28134",
@@ -156327,7 +156438,7 @@
       "grade": "A",
       "inspector_id": "3539",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -156382,6 +156493,45 @@
     },
     {
       "search_label": "recent_restaurants",
+      "row_control": "ctl02",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl02$ViolationDetails",
+      "inspection_date": "12/31/2026",
+      "facility_name": "DASH IN #3000",
+      "address": "9930 N TRYON ST \n \nCHARLOTTE, NC 28262",
+      "state_id": "20600111785",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "98.50",
+      "grade": "A",
+      "inspector_id": "2159",
+      "first_seen": "2027-01-01T17:36:06+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [
+        {
+          "item": "16",
+          "demerits": "1.50",
+          "description": "Food-contact surfaces: cleaned & sanitized",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-601.11(A) Equipment food contact surfaces and utensils shall be clean to sight and touch. -Pf. \nObserved food debris and sticker residue on containers/utensils stored as clean on the drying rack. CDI- returned to wash, rinse, sanitize.\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: Sanitizing Solutions - https://youtu.be/ykP2mr9CtRg , How to Test Sanitizer https://youtu.be/y0SjmnabFaY , and Cleaning and Sanitizing Food Contact Surfaces https://youtu.be/av1Rbh-lh08 ."
+        },
+        {
+          "item": "44",
+          "demerits": "0",
+          "description": "Utensils, equipment & linens: properly stored, dried & handled",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying.\nObserved wet stacked containers on the drying rack."
+        }
+      ],
+      "violation_text": "16 - Food-contact surfaces: cleaned & sanitized: 4-601.11(A) Equipment food contact surfaces and utensils shall be clean to sight and touch. -Pf. \nObserved food debris and sticker residue on containers/utensils stored as clean on the drying rack. CDI- returned to wash, rinse, sanitize.\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: Sanitizing Solutions - https://youtu.be/ykP2mr9CtRg , How to Test Sanitizer https://youtu.be/y0SjmnabFaY , and Cleaning and Sanitizing Food Contact Surfaces https://youtu.be/av1Rbh-lh08 .\n\n44 - Utensils, equipment & linens: properly stored, dried & handled: 4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying.\nObserved wet stacked containers on the drying rack.",
+      "result": "Score 98.50 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
       "row_control": "ctl01",
       "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl01$ViolationDetails",
       "inspection_date": "12/31/2026",
@@ -156393,7 +156543,7 @@
       "grade": "A",
       "inspector_id": "3226",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -156450,7 +156600,7 @@
       "grade": "A",
       "inspector_id": "3210",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "EHS notes that further non-compliance in cold holding on next inspection may lead to a risk control plan.",
       "violations": [
         {
@@ -156496,8 +156646,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl26",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl26$ViolationDetails",
+      "row_control": "ctl28",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl28$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "ZAIWA SUSHI",
       "address": "12007 SAM ROPER DR STE B\n \nCHARLOTTE, NC 28269",
@@ -156507,7 +156657,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Written TPHC procedures were given to PIC during inspection. Parasite destruction from JFG information is posted on wall near Employee Health Policy. Items are frozen at -4F for a period of 7 days. PIC has been advised to obtain new Parasite Destruction information from supplier for 2027.",
       "violations": [
         {
@@ -156562,8 +156712,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl25",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl25$ViolationDetails",
+      "row_control": "ctl27",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl27$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "WALMART SUPERCENTER DELI # 1452 ARBORETUM",
       "address": "3209 PINEVILLE-MATTHEWS RD \n \nCHARLOTTE, NC 28227",
@@ -156573,7 +156723,7 @@
       "grade": "A",
       "inspector_id": "3413",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -156619,8 +156769,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl24",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl24$ViolationDetails",
+      "row_control": "ctl26",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl26$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "VARA JUICE",
       "address": "3061 N. SHARON AMITY RD STE 2\n \nCHARLOTTE, NC 28205",
@@ -156630,7 +156780,7 @@
       "grade": "A",
       "inspector_id": "3120",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -156739,8 +156889,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl23",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl23$ViolationDetails",
+      "row_control": "ctl25",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl25$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "TACO BELL #5349",
       "address": "20329 WEST CATAWBA AV \n \nCORNELIUS, NC 28031",
@@ -156750,7 +156900,7 @@
       "grade": "A",
       "inspector_id": "3023",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Taco Bell new policy appears to be Time for Quality Only",
       "violations": [
         {
@@ -156823,8 +156973,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl22",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl22$ViolationDetails",
+      "row_control": "ctl24",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl24$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "SUMMIT COFFEE BIRKDALE",
       "address": "16639 BIRKDALE COMMONS PY \n \nHUNTERSVILLE, NC 28078",
@@ -156834,7 +156984,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -156880,8 +157030,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl21",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl21$ViolationDetails",
+      "row_control": "ctl23",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl23$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "SEABOARD SOUTHEND",
       "address": "3232 SOUTH BV STE 101\n \nCHARLOTTE, NC 28209",
@@ -156891,7 +157041,7 @@
       "grade": "A",
       "inspector_id": "1774",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157000,8 +157150,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl20",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl20$ViolationDetails",
+      "row_control": "ctl22",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl22$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "SANDWICH MAX",
       "address": "933 LOUISE AV UNIT 301\n \nCHARLOTTE, NC 28204",
@@ -157011,7 +157161,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "REHS recommended utilizing TPHC for deli meats and cheeses stored in the top portion of meat prep if they are not able to maintain these items under proper temperature control during service.",
       "violations": [
         {
@@ -157039,8 +157189,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl19",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl19$ViolationDetails",
+      "row_control": "ctl21",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl21$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "ROMEO AND JULIET PIZZERIA",
       "address": "8142 MT HOLLY-HUNTERSVILLE RD SUITE C\n \nCHARLOTTE, NC 28216",
@@ -157050,7 +157200,7 @@
       "grade": "A",
       "inspector_id": "3630",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157231,8 +157381,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl18",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl18$ViolationDetails",
+      "row_control": "ctl20",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl20$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "RESIDENCE INN",
       "address": "220 E TRADE ST \n \nCHARLOTTE, NC 28202",
@@ -157242,7 +157392,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157288,8 +157438,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl17",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl17$ViolationDetails",
+      "row_control": "ctl19",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl19$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "PRIME FOOD EXPRESS",
       "address": "13720 MALLARD CREEK RD SUITE B\n \nCHARLOTTE, NC 28262",
@@ -157299,7 +157449,7 @@
       "grade": "A",
       "inspector_id": "3528",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157345,8 +157495,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl16",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl16$ViolationDetails",
+      "row_control": "ctl18",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl18$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "PIZZA HUT #788348",
       "address": "5618 ALBEMARLE RD STE 100B\n \nCHARLOTTE, NC 28212",
@@ -157356,7 +157506,7 @@
       "grade": "A",
       "inspector_id": "3226",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157411,8 +157561,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl15",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl15$ViolationDetails",
+      "row_control": "ctl17",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl17$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "PAPER DOLL LOUNGE",
       "address": "3221 WILKINSON BV \n \nCHARLOTTE, NC 28208",
@@ -157422,7 +157572,7 @@
       "grade": "A",
       "inspector_id": "3537",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157450,8 +157600,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl14",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl14$ViolationDetails",
+      "row_control": "ctl16",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl16$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "HAMPTON INN LAKE NORMAN",
       "address": "19501 STATESVILLE RD \n \nCORNELIUS, NC 28031",
@@ -157461,7 +157611,7 @@
       "grade": "A",
       "inspector_id": "3023",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "TPHC - Hot Bar, Boiled Eggs, Coffee Creamer",
       "violations": [
         {
@@ -157507,8 +157657,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl13",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl13$ViolationDetails",
+      "row_control": "ctl15",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl15$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "FLORA",
       "address": "2120 SOUTH BV STE 1\n \nCHARLOTTE, NC 28203",
@@ -157518,7 +157668,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157609,8 +157759,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl12",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl12$ViolationDetails",
+      "row_control": "ctl14",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl14$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "FIREBIRDS",
       "address": "3920 SHARON RD \n \nCHARLOTTE, NC 28211",
@@ -157620,7 +157770,7 @@
       "grade": "A",
       "inspector_id": "3120",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157738,8 +157888,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl11",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl11$ViolationDetails",
+      "row_control": "ctl13",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl13$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "COOK OUT #341",
       "address": "10525 MALLARD CREEK RD \n \nCHARLOTTE, NC 28262",
@@ -157749,7 +157899,7 @@
       "grade": "A",
       "inspector_id": "3528",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157822,8 +157972,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl10",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl10$ViolationDetails",
+      "row_control": "ctl12",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl12$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "CITY BBQ GALLERIA",
       "address": "1514 GALLERIA BV \n \nCHARLOTTE, NC 28270",
@@ -157833,7 +157983,7 @@
       "grade": "A",
       "inspector_id": "2882",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157906,8 +158056,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl09",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl09$ViolationDetails",
+      "row_control": "ctl11",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl11$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "BURGER KING #8633",
       "address": "5501 JOSH BIRMINGHAM PY ATRIUM\n \nCHARLOTTE, FL 20208",
@@ -157917,7 +158067,7 @@
       "grade": "A",
       "inspector_id": "3539",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -157954,8 +158104,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl08",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl08$ViolationDetails",
+      "row_control": "ctl10",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl10$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "BONNIE AND CLYDES RESTAURANT AND LOUNGE",
       "address": "10822 PROVIDENCE RD STE 100\n \nCHARLOTTE, NC 28277",
@@ -157965,7 +158115,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-31T17:21:32+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -158047,8 +158197,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl07",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl07$ViolationDetails",
+      "row_control": "ctl09",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl09$ViolationDetails",
       "inspection_date": "12/30/2026",
       "facility_name": "ARBYS #7380",
       "address": "311 S KINGS DR \n \nCHARLOTTE, NC 28204",
@@ -158058,7 +158208,7 @@
       "grade": "A",
       "inspector_id": "3226",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Observed temperatures in WIC just barely hanging on to 41F. PIC stated WIC had been repaired recently. EHS encouraged the thermostat to be lowered to ensure all items in WIC holding 41F and below at all times.",
       "violations": [
         {
@@ -160914,8 +161064,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl41",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl41$ViolationDetails",
+      "row_control": "ctl43",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl43$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "TACO BELL #032747",
       "address": "3612 N SHARON AMITY RD \n \nCHARLOTTE, NC 28205",
@@ -160925,7 +161075,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-29T17:24:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -160980,8 +161130,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl40",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl40$ViolationDetails",
+      "row_control": "ctl42",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl42$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "SUMAQ COFFEE",
       "address": "6259 SOUTH BV \n \nCHARLOTTE, NC 28217",
@@ -160991,7 +161141,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161109,8 +161259,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl39",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl39$ViolationDetails",
+      "row_control": "ctl41",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl41$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "SUFFOLK PUNCH BIRKDALE",
       "address": "16912 BIRKDALE COMMONS PY \n \nHUNTERSVILLE, NC 28078",
@@ -161120,7 +161270,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-29T17:24:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Permit Condition: This FOOD ESTABLISHMENT is prohibited from using raw animal proteins. All animal proteins will arrive at the establishment in commercially packaged/pre-cooked form.",
       "violations": [
         {
@@ -161175,8 +161325,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl38",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl38$ViolationDetails",
+      "row_control": "ctl40",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl40$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "STARBUCKS DE CONNECTOR",
       "address": "5501 JOSH BIRMINGHAM PY D/E CONNECTOR\n \nCHARLOTTE, NC 28208",
@@ -161186,7 +161336,7 @@
       "grade": "A",
       "inspector_id": "3539",
       "first_seen": "2026-12-29T17:24:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161241,8 +161391,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl37",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl37$ViolationDetails",
+      "row_control": "ctl39",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl39$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "SOPHIES KITCHEN",
       "address": "2005 EAST ARBORS DR \n \nCHARLOTTE, NC 28262",
@@ -161252,7 +161402,7 @@
       "grade": "A",
       "inspector_id": "3528",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161316,8 +161466,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl36",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl36$ViolationDetails",
+      "row_control": "ctl38",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl38$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "SAMS CLUB #6540 BAKERY/CAFE",
       "address": "8909 J W CLAY BV \n \nCHARLOTTE, NC 28262",
@@ -161327,7 +161477,7 @@
       "grade": "A",
       "inspector_id": "3441",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "During walkthrough and inspection, EHS observed employee restrooms at back of establishment had been repaired and are back operational. \nPIC was able to pull up employee health policy used by establishment. \nTwo score cards provided for bakery/cafe.",
       "violations": [
         {
@@ -161382,8 +161532,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl35",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl35$ViolationDetails",
+      "row_control": "ctl37",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl37$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "POTBELLY SANDWICH SHOP # 634",
       "address": "1055 METROPOLITAN AV STE 140\n \nCHARLOTTE, NC 28204",
@@ -161393,7 +161543,7 @@
       "grade": "A",
       "inspector_id": "3120",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161439,8 +161589,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl34",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl34$ViolationDetails",
+      "row_control": "ctl36",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl36$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "NANA MORRISONS SOUL FOOD",
       "address": "9810 GILEAD RD STE A-105\n \nHUNTERSVILLE, NC 28078",
@@ -161450,7 +161600,7 @@
       "grade": "A",
       "inspector_id": "2159",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161487,8 +161637,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl33",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl33$ViolationDetails",
+      "row_control": "ctl35",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl35$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "MIDDLE JAMES BREWING COMPANY",
       "address": "400 N POLK ST UNIT B\n \nPINEVILLE, NC 28134",
@@ -161498,7 +161648,7 @@
       "grade": "A",
       "inspector_id": "3149",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161544,8 +161694,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl32",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl32$ViolationDetails",
+      "row_control": "ctl34",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl34$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "MCDONALDS #11604 ARBORETUM",
       "address": "3315 PINEVILLE-MATTHEWS RD \n \nCHARLOTTE, NC 28226",
@@ -161555,7 +161705,7 @@
       "grade": "A",
       "inspector_id": "1774",
       "first_seen": "2026-12-29T17:24:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161619,8 +161769,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl31",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl31$ViolationDetails",
+      "row_control": "ctl33",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl33$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "EL TROPICO RESTAURANT",
       "address": "4335 N TRYON ST \n \nCHARLOTTE, NC 28213",
@@ -161630,7 +161780,7 @@
       "grade": "A",
       "inspector_id": "3493",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "EHS observed dedicated storage racks in dry storage and WIC/WIF for MFU (La Chilanguita and Taqueria Chonitas)",
       "violations": [
         {
@@ -161676,8 +161826,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl30",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl30$ViolationDetails",
+      "row_control": "ctl32",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl32$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "CHIPOTLE MEXICAN GRILL #5736",
       "address": "20205 W CATAWBA AV STE A\n \nCORNELIUS, NC 28031",
@@ -161687,7 +161837,7 @@
       "grade": "A",
       "inspector_id": "2159",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Observed dirty utensils/containers stored on the floor in the wash pit area. Wash pit capacity was observed to be more than washing operation could support at the time of inspection. Discussed additional storage options for clean and dirty utensils with PIC.",
       "violations": [
         {
@@ -161733,8 +161883,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl29",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl29$ViolationDetails",
+      "row_control": "ctl31",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl31$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "CARIBOU COFFEE #1532",
       "address": "8908 LINDHOLM DR STE C\n \nHUNTERSVILLE, NC 28078",
@@ -161744,7 +161894,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Establishment uses TPHC for customer self-serve milk. Written TPHC procedures are stored in Food Safety binder in office. Start and discard time are tracked using day/dot stickers or grease pencil on milk carafes.",
       "violations": [
         {
@@ -161808,8 +161958,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl28",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl28$ViolationDetails",
+      "row_control": "ctl30",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl30$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "ARBYS #8573",
       "address": "18240 STATESVILLE RD \n \nCORNELIUS, NC 28031",
@@ -161819,7 +161969,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Establishment uses TPHC (TILT) for roast beef held on slicer and in heat and hold drawers. Discard times are tracked using digital timer on heat and hold drawer. Written TPHC (TILT) procedures are kept in office compliance binder.",
       "violations": [
         {
@@ -161847,8 +161997,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl27",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl27$ViolationDetails",
+      "row_control": "ctl29",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl29$ViolationDetails",
       "inspection_date": "12/29/2026",
       "facility_name": "ARBY'S #8798",
       "address": "5226 E INDEPENDENCE BV \n \nCHARLOTTE, NC 28212",
@@ -161858,7 +162008,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-30T20:50:04+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161886,8 +162036,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl53",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl53$ViolationDetails",
+      "row_control": "ctl55",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl55$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "WINGSTOP #2468",
       "address": "4922 TROJAN DR SUITE 190\n \nCHARLOTTE, NC 28278",
@@ -161897,7 +162047,7 @@
       "grade": "A",
       "inspector_id": "3414",
       "first_seen": "2026-12-24T16:37:49+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -161934,8 +162084,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl52",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl52$ViolationDetails",
+      "row_control": "ctl54",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl54$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "SNOOZE AM EATERY #604",
       "address": "4425 SHARON RD SUITE S170\n \nCHARLOTTE, NC 28211",
@@ -161945,7 +162095,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162036,8 +162186,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl51",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl51$ViolationDetails",
+      "row_control": "ctl53",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl53$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "RENAISSANCE PATISSERIE",
       "address": "6401 CARNEGIE BV 4A\n \nCHARLOTTE, NC 28211",
@@ -162047,7 +162197,7 @@
       "grade": "A",
       "inspector_id": "3380",
       "first_seen": "2026-12-24T16:37:49+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162093,8 +162243,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl50",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl50$ViolationDetails",
+      "row_control": "ctl52",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl52$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "REFUEL AT ALOFT CHARLOTTE UPTOWN",
       "address": "210 E TRADE ST SUITE 500\n \nCHARLOTTE, NC 28202",
@@ -162104,7 +162254,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162141,8 +162291,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl49",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl49$ViolationDetails",
+      "row_control": "ctl51",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl51$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "LAS MERAS TORTAS",
       "address": "5661 FARM POND LN \n \nCHARLOTTE, NC 28212",
@@ -162152,7 +162302,7 @@
       "grade": "A",
       "inspector_id": "3152",
       "first_seen": "2026-12-24T16:37:49+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Facility voluntarily closed due to no sanitizer available at the 3 comp sink or the dish machine. Manager arrived and educated employees on using bleach at the 3 comp sink. \nFacility reopened today.",
       "violations": [
         {
@@ -162261,8 +162411,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl48",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl48$ViolationDetails",
+      "row_control": "ctl50",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl50$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "LA CARIDAD RESTAURANT",
       "address": "6404 ALBEMARLE RD STE A\n \nCHARLOTTE, NC 28212",
@@ -162272,7 +162422,7 @@
       "grade": "A",
       "inspector_id": "3149",
       "first_seen": "2026-12-24T16:37:49+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162363,8 +162513,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl47",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl47$ViolationDetails",
+      "row_control": "ctl49",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl49$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "IHOP #492 MATTHEWS",
       "address": "9253 E INDEPENDENCE BV \n \nMATTHEWS, NC 28105",
@@ -162374,7 +162524,7 @@
       "grade": "A",
       "inspector_id": "2882",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162447,8 +162597,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl46",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl46$ViolationDetails",
+      "row_control": "ctl48",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl48$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "HYATT PLACE-CHARLOTTE CITY PARK",
       "address": "4119 SOUTH STREAM BV \n \nCHARLOTTE, NC 28217",
@@ -162458,7 +162608,7 @@
       "grade": "A",
       "inspector_id": "3414",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162504,8 +162654,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl45",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl45$ViolationDetails",
+      "row_control": "ctl47",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl47$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "HONEST INDIAN VEGETARIAN RESTAURANT",
       "address": "311 S POLK ST SUITE 10\n \nPINEVILLE, NC 28134",
@@ -162515,7 +162665,7 @@
       "grade": "A",
       "inspector_id": "2134",
       "first_seen": "2026-12-24T16:37:49+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Note: salted butter is now being used for clarified butter.",
       "violations": [
         {
@@ -162561,8 +162711,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl44",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl44$ViolationDetails",
+      "row_control": "ctl46",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl46$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "HILTON GARDEN INN",
       "address": "1920 AYRSLEY TOWN BV \n \nCHARLOTTE, NC 28273",
@@ -162572,7 +162722,7 @@
       "grade": "A",
       "inspector_id": "3381",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162627,8 +162777,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl43",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl43$ViolationDetails",
+      "row_control": "ctl45",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl45$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "FOUR POINTS BY SHERATON CHARLOTTE-PINEVILLE",
       "address": "9705 LEITNER DR \n \nPINEVILLE, NC 28134",
@@ -162638,7 +162788,7 @@
       "grade": "A",
       "inspector_id": "3539",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "-EHS observed a new employee who has not yet began food handling being trained. PIC was reminded to ensure all employees read and sign the employee health and reporting agreement prior to beginning food handling tasks; this included temporary kitchen staff who engage in food handling. No violation noted- however, PIC is advised to confirm with EHS within 10 days that the employee health agreement has been signed by new staff members.\n\n-Items are marked for TPHC with signage posted directly above the TPHC foods in both locations; grab and go mini cooler, and cooked foods serving line. These times do not vary on weekends. If hours change or begin to vary, update signage or provide accurate time labels daily.",
       "violations": [
         {
@@ -162675,8 +162825,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl42",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl42$ViolationDetails",
+      "row_control": "ctl44",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl44$ViolationDetails",
       "inspection_date": "12/23/2026",
       "facility_name": "ANTOJITOS LATINOS DELI",
       "address": "8300 BELLHAVEN BV \n \nCHARLOTTE, NC 28216",
@@ -162686,7 +162836,7 @@
       "grade": "A",
       "inspector_id": "3602",
       "first_seen": "2026-12-24T16:37:49+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162777,8 +162927,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl65",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl65$ViolationDetails",
+      "row_control": "ctl67",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl67$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "SUB-ONE",
       "address": "516 N GRAHAM ST SUITE A\n \nCHARLOTTE, NC 28202",
@@ -162788,7 +162938,7 @@
       "grade": "A",
       "inspector_id": "3441",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "EHS provided updated employee health handout, emailed copy of 2-comp SOP.",
       "violations": [
         {
@@ -162861,8 +163011,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl64",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl64$ViolationDetails",
+      "row_control": "ctl66",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl66$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "STAYBRIDGE SUITES CHARLOTTE - TYVOLA",
       "address": "6017 TYVOLA GLEN CR \n \nCHARLOTTE, NC 28217",
@@ -162872,7 +163022,7 @@
       "grade": "A",
       "inspector_id": "3414",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162918,8 +163068,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl63",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl63$ViolationDetails",
+      "row_control": "ctl65",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl65$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "STARBUCKS AT GRAND BOHEMIAN",
       "address": "201 W TRADE ST \n \nCHARLOTTE, NC 28202",
@@ -162929,7 +163079,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -162966,8 +163116,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl62",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl62$ViolationDetails",
+      "row_control": "ctl64",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl64$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "PHILLY CORNER",
       "address": "8535 HANKINS RD \n \nCHARLOTTE, NC 28269",
@@ -162977,7 +163127,7 @@
       "grade": "A",
       "inspector_id": "3528",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "PIC discussed potentially hot holding cheese whiz on the grill. PIC stated that the product will be purchased, reheated to 165F and hot held at 135F or above. At the end of the day the product will be cooled to 41F or below complying with cooling parameters. PIC stated that the product will be date marked for a maximum of seven days and discarded. \n\nFacility currently cooks and cools chicken tenders and chicken wings. Facility marinates raw chicken tenders but is currently listed as a risk category 2. Facility stated that they are going to look into switching raw tenders to RTE chicken tenders instead of there marinating, cooking, and cooling process. EHS will follow-up to ensure risk category is accurate for facility and reflects their processes. EHS left business card.",
       "violations": [
         {
@@ -163023,8 +163173,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl61",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl61$ViolationDetails",
+      "row_control": "ctl63",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl63$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "LOTUS CUISINE II",
       "address": "4100 CARMEL RD SUITE C\n \nCHARLOTTE, NC 28226",
@@ -163034,7 +163184,7 @@
       "grade": "A",
       "inspector_id": "1774",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Recommend going to health.mecknc.gov going to environmental health and printing off hand outs. There are many useful training and handouts in Chinese. \n\nGet Servsafe class renewed for food protection manager.",
       "violations": [
         {
@@ -163161,8 +163311,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl60",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl60$ViolationDetails",
+      "row_control": "ctl62",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl62$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "HIBACHI BUFFET SUSHI & GRILL",
       "address": "9925 E INDEPENDENCE BV \n \nMATTHEWS, NC 28105",
@@ -163172,7 +163322,7 @@
       "grade": "A",
       "inspector_id": "2882",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163254,8 +163404,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl59",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl59$ViolationDetails",
+      "row_control": "ctl61",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl61$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "FUSION 108",
       "address": "10010 ROSE COMMONS DR SUITE A\n \nHUNTERSVILLE, NC 28078",
@@ -163265,7 +163415,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Establishment uses TPHC for holding blanched broccoli, cooked onions, blanched cabbage, garlic/oil mixture, and beaten egg. Items are kept on prep cart or prep table next to make line. TPHC procedures were not in use during today's inspection. Written TPHC procedures are posted on wall near cash register. Establishment uses approved food coloring for pork and sauces.",
       "violations": [
         {
@@ -163356,8 +163506,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl58",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl58$ViolationDetails",
+      "row_control": "ctl60",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl60$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "DOGWOOD",
       "address": "601 S COLLEGE ST \n \nCHARLOTTE, NC 28202",
@@ -163367,7 +163517,7 @@
       "grade": "A",
       "inspector_id": "3440",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163449,8 +163599,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl57",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl57$ViolationDetails",
+      "row_control": "ctl59",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl59$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "CRUST PIZZA, THE",
       "address": "1600 E WOODLAWN RD SUITE 250\n \nCHARLOTTE, NC 28209",
@@ -163460,7 +163610,7 @@
       "grade": "A",
       "inspector_id": "3439",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163497,8 +163647,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl56",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl56$ViolationDetails",
+      "row_control": "ctl58",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl58$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "BURGER KING #23057",
       "address": "250 E WOODLAWN RD \n \nCHARLOTTE, NC 28217",
@@ -163508,7 +163658,7 @@
       "grade": "A",
       "inspector_id": "3381",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163545,8 +163695,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl55",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl55$ViolationDetails",
+      "row_control": "ctl57",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl57$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "BEATRIX MARKET / WOW BAO",
       "address": "5501 JOSH BIRMINGHAM PY C6\n \nCHARLOTTE, NC 28208",
@@ -163556,7 +163706,7 @@
       "grade": "A",
       "inspector_id": "1926",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Send cooling logs to Stephen.Graham@mecknc.gov",
       "violations": [
         {
@@ -163638,8 +163788,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl54",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl54$ViolationDetails",
+      "row_control": "ctl56",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl56$ViolationDetails",
       "inspection_date": "12/22/2026",
       "facility_name": "BABE & BUTCHER PARK ROAD",
       "address": "4325 PARK RD STE 308\n \nCHARLOTTE, NC 28209",
@@ -163649,7 +163799,7 @@
       "grade": "A",
       "inspector_id": "3439",
       "first_seen": "2026-12-23T16:44:08+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Facility is only doing catering today so facility was not utilizing FOH cold holding units. \n\nPIC inquired about vacuum sealing cheeses. EHS advised that PIC could contact the HACCP Committee with questions. EHS also provided facility with HACCP Guidance Document.",
       "violations": [
         {
@@ -163668,8 +163818,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl90",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl90$ViolationDetails",
+      "row_control": "ctl92",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl92$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "ZAXBY'S #74325",
       "address": "4102 MT HOLLY-HUNTERSVILLE RD \n \nCHARLOTTE, NC 28216",
@@ -163679,7 +163829,7 @@
       "grade": "A",
       "inspector_id": "3630",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Product that has previously been placed in a frozen dessert dispenser and drawn through the dispenser (re-run) shall not be reused. Establishments must have the appropriate cleaning brushes to adequately clean internal components.",
       "violations": [
         {
@@ -163761,8 +163911,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl89",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl89$ViolationDetails",
+      "row_control": "ctl91",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl91$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "WYNDHAM GARDEN CHARLOTTE EXECUTIVE PARK",
       "address": "440 GRIFFITH RD \n \nCHARLOTTE, NC 28217",
@@ -163772,7 +163922,7 @@
       "grade": "A",
       "inspector_id": "3414",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163836,8 +163986,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl88",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl88$ViolationDetails",
+      "row_control": "ctl90",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl90$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "THE FLYING BISCUIT MATTHEWS",
       "address": "110 MATTHEWS STATION ST STE 1A\n \nMATTHEWS, NC 28105",
@@ -163847,7 +163997,7 @@
       "grade": "A",
       "inspector_id": "3582",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163938,8 +164088,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl87",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl87$ViolationDetails",
+      "row_control": "ctl89",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl89$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "TASTY BOWL, THE",
       "address": "2900 WESTINGHOUSE BV \n \nCHARLOTTE, NC 28273",
@@ -163949,7 +164099,7 @@
       "grade": "A",
       "inspector_id": "3414",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -163977,8 +164127,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl86",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl86$ViolationDetails",
+      "row_control": "ctl88",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl88$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "TABLA INDIAN RESTAURANT",
       "address": "15025 LANCASTER HY # D8\n \nCHARLOTTE, NC 28277",
@@ -163988,7 +164138,7 @@
       "grade": "A",
       "inspector_id": "3539",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164034,8 +164184,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl85",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl85$ViolationDetails",
+      "row_control": "ctl87",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl87$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "SUNRISE RESTAURANT",
       "address": "8923 ALBEMARLE RD \n \nCHARLOTTE, NC 28227",
@@ -164045,7 +164195,7 @@
       "grade": "A",
       "inspector_id": "3210",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164100,8 +164250,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl84",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl84$ViolationDetails",
+      "row_control": "ctl86",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl86$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "SMOKIN CUE",
       "address": "10901 UNIVERSITY CITY BV \n \nCHARLOTTE, NC 28213",
@@ -164111,7 +164261,7 @@
       "grade": "A",
       "inspector_id": "3528",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164139,8 +164289,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl83",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl83$ViolationDetails",
+      "row_control": "ctl85",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl85$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "REID'S FINE FOODS",
       "address": "4331 BARCLAY DOWNS DR \n \nCHARLOTTE, NC 28209",
@@ -164150,7 +164300,7 @@
       "grade": "A",
       "inspector_id": "3120",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "EHS observed a change in HACCP plan (change in model of vacuum sealer.) Establishment shall reach out to Mecklenburg County Health Department to verify and approve any equipment or procedural changes to HACCP procedures.",
       "violations": [
         {
@@ -164223,8 +164373,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl82",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl82$ViolationDetails",
+      "row_control": "ctl84",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl84$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "POKE EXPRESS",
       "address": "16041 JOHNSTON RD SUITE G\n \nCHARLOTTE, NC 28277",
@@ -164234,7 +164384,7 @@
       "grade": "A",
       "inspector_id": "3582",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Observed induction burner actively in use and air fryer in back of kitchen next to mop sink along with many personal items that PIC states is for personal use. Facility does not have a hood vent system in place and cooking is prohibited.",
       "violations": [
         {
@@ -164280,8 +164430,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl81",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl81$ViolationDetails",
+      "row_control": "ctl83",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl83$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "ORIGINAL NY BAGELS, THE",
       "address": "214 N TRYON ST STE B2\n \nCHARLOTTE, NC 28202",
@@ -164291,7 +164441,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "According to PIC tuna salad, chicken salad and egg salad are received from the Original NY bagel commissary in Mooresville NC.",
       "violations": [
         {
@@ -164346,8 +164496,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl80",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl80$ViolationDetails",
+      "row_control": "ctl82",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl82$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "NEW ZEALAND CAFE",
       "address": "1717 SARDIS RD N \n \nCHARLOTTE, NC 28270",
@@ -164357,7 +164507,7 @@
       "grade": "A",
       "inspector_id": "2882",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164394,8 +164544,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl79",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl79$ViolationDetails",
+      "row_control": "ctl81",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl81$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "NAUTICAL BOWLS ARBORETUM",
       "address": "8040 PROVIDENCE RD STE 400\n \nCHARLOTTE, NC 28277",
@@ -164405,7 +164555,7 @@
       "grade": "A",
       "inspector_id": "2222",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164442,8 +164592,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl78",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl78$ViolationDetails",
+      "row_control": "ctl80",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl80$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "MCDONALDS #37272",
       "address": "7051 SOUTH BV \n \nCHARLOTTE, NC 28217",
@@ -164453,7 +164603,7 @@
       "grade": "A",
       "inspector_id": "1774",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164517,8 +164667,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl77",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl77$ViolationDetails",
+      "row_control": "ctl79",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl79$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "LA MESA DEL RINCON",
       "address": "7146 E INDEPENDENCE BV SUITE E-F\n \nCHARLOTTE, NC 28227",
@@ -164528,7 +164678,7 @@
       "grade": "A",
       "inspector_id": "3210",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "EHS and Noe had a long discussion about repeat risk factor violations present in the facility today. EHS and PIC discussed that repeat risk factors must be remediated and maintained in compliance. PIC understood. \nEHS and PIC discussed Food Safety Management Systems that shall be put in place in order to achieve full compliance in the violations from todays inspection.",
       "violations": [
         {
@@ -164592,8 +164742,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl76",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl76$ViolationDetails",
+      "row_control": "ctl78",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl78$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "LA BELLE HELENE",
       "address": "300 S TRYON SUITE 100\n \nCHARLOTTE, NC 28202",
@@ -164603,7 +164753,7 @@
       "grade": "A",
       "inspector_id": "3119",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164649,8 +164799,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl75",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl75$ViolationDetails",
+      "row_control": "ctl77",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl77$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "JIMMY JOHN'S #2155",
       "address": "9525 BIRKDALE CROSSING DR SUITE 100\n \nHUNTERSVILLE, NC 28078",
@@ -164660,7 +164810,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164706,8 +164856,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl74",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl74$ViolationDetails",
+      "row_control": "ctl76",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl76$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "FIVE GUYS FAMOUS BURGERS & FRIES-BLAKENEY",
       "address": "9820 REA RD \n \nCHARLOTTE, NC 28277",
@@ -164717,7 +164867,7 @@
       "grade": "A",
       "inspector_id": "2363",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Facility provides free peanuts in the shell for customers. These are not protected in anyway from patrons contamination. Given the product is free no violation was documented.",
       "violations": [
         {
@@ -164772,8 +164922,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl73",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl73$ViolationDetails",
+      "row_control": "ctl75",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl75$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "FIREHOUSE SUBS #1321",
       "address": "7211 WAVERLY WALK AV \n \nCHARLOTTE, NC 28277",
@@ -164783,7 +164933,7 @@
       "grade": "A",
       "inspector_id": "2398",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164840,7 +164990,7 @@
       "grade": "B",
       "inspector_id": "3381",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -164958,8 +165108,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl71",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl71$ViolationDetails",
+      "row_control": "ctl73",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl73$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "CHICKEN BEE",
       "address": "10210 COULOAK DR STE F\n \nCHARLOTTE, NC 28216",
@@ -164969,7 +165119,7 @@
       "grade": "A",
       "inspector_id": "3602",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Observed WIC off and not in use at start of inspection. PIC turned WIC on and the ambient temperature of the unit reached 39F. EHS discussed with PIC the permit conditions for the facility requiring the use of the WIC. PIC stated the WIC will remain on and in-use.",
       "violations": [
         {
@@ -165024,8 +165174,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl70",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl70$ViolationDetails",
+      "row_control": "ctl72",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl72$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "BOJANGLES' #930",
       "address": "1604 GALLERIA BV \n \nCHARLOTTE, NC 28270",
@@ -165035,7 +165185,7 @@
       "grade": "A",
       "inspector_id": "2882",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -165090,8 +165240,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl69",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl69$ViolationDetails",
+      "row_control": "ctl71",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl71$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "BIG APPLE DELI",
       "address": "201 W ARROWOOD RD \n \nCHARLOTTE, NC 28217",
@@ -165101,7 +165251,7 @@
       "grade": "A",
       "inspector_id": "3381",
       "first_seen": "2026-12-22T16:58:16+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -165147,8 +165297,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl68",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl68$ViolationDetails",
+      "row_control": "ctl70",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl70$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "BARNES & NOBLE CAFE",
       "address": "8725 TOWNLEY RD \n \nHUNTERSVILLE, NC 28078",
@@ -165158,7 +165308,7 @@
       "grade": "A",
       "inspector_id": "2880",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -165240,8 +165390,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl67",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl67$ViolationDetails",
+      "row_control": "ctl69",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl69$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "ARDENTE KITCHEN",
       "address": "500 E MOREHEAD ST SUITE 100\n \nCHARLOTTE, NC 28202",
@@ -165251,7 +165401,7 @@
       "grade": "A",
       "inspector_id": "3440",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -165288,8 +165438,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl66",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl66$ViolationDetails",
+      "row_control": "ctl68",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl68$ViolationDetails",
       "inspection_date": "12/21/2026",
       "facility_name": "ADMIRALS CLUB C CONCOURSE",
       "address": "5501 JOSH BIRMINGHAM PY D/E CONNECTOR\n \nCHARLOTTE, NC 28208",
@@ -165299,7 +165449,7 @@
       "grade": "A",
       "inspector_id": "3440",
       "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "- New dish machine is not an exact like for like replacement. Previous model that is still currently installed but is planed on being removed due to it being broken is the Ecolab ES2000-HT that requires 46.24 GPH. New machine that is waiting to be installed is the Ecolab XL-HT VV that requires 31.54 GPH. New machine is approved as it is more efficient and requires less GPH.",
       "violations": [
         {
@@ -167742,8 +167892,8 @@
     },
     {
       "search_label": "recent_restaurants",
-      "row_control": "ctl91",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl91$ViolationDetails",
+      "row_control": "ctl93",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl93$ViolationDetails",
       "inspection_date": "12/19/2026",
       "facility_name": "TRIMURTI TEMPLE DEVASTHANAM",
       "address": "6441 BEATTIES FORD RD \n \nCHARLOTTE, NC 28216",
@@ -167753,7 +167903,7 @@
       "grade": "A",
       "inspector_id": "3224",
       "first_seen": "2026-12-20T15:19:25+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -167768,6 +167918,365 @@
       ],
       "violation_text": "49 - Non-food contact surfaces clean: 4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues.\nObserved buildups of splash and debris on outside of refrigerator doors, gaskets and interior shelves of 4 door refrigerator. - 0.5 -",
       "result": "Score 99.50 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl99",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl99$ViolationDetails",
+      "inspection_date": "12/18/2026",
+      "facility_name": "COMFORT INN & SUITES",
+      "address": "19521 LIVERPOOL PY \n \nCORNELIUS, NC 28031",
+      "state_id": "2060019174",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "96",
+      "grade": "A",
+      "inspector_id": "3023",
+      "first_seen": "2026-12-18T15:51:23+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "No TPHC",
+      "violations": [
+        {
+          "item": "10",
+          "demerits": "1",
+          "description": "Handwashing sinks supplied & accessible",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "6-301.12 Provide paper towels or approved alternative for hand drying at each handsink. -Pf\n5-202.12 Provide at least 100F water at handsinks.\nObserved missing paper towels for the kitchen hand sink. Observed 78 degree water in the kitchen hand sink. CDI - Paper towels were provided. Manager has submitted a work order to have the hot water turned on for the hand sink."
+        },
+        {
+          "item": "23",
+          "demerits": "1.50",
+          "description": "Proper date marking & disposition",
+          "corrected_during_inspection": "Yes",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "REPEAT\n3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \nObserved missing date marks for an open gallon of milk. CDI - Manager labeled for the date it was opened."
+        },
+        {
+          "item": "41",
+          "demerits": "0",
+          "description": "Wiping cloths: properly used & stored",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-304.14(B) Hold in-use wiping cloths in properly concentrated sanitizer between uses.\nObserved a soiled wiping cloth stored on a cart in the kitchen."
+        },
+        {
+          "item": "47",
+          "demerits": "0",
+          "description": "Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-402.11 Fixed equipment shall be spaced to allow access for cleaning around the equipment or sealed to adjoining equipment or walls.\nObserved missing caulk for sections of the 3-compartment sink."
+        },
+        {
+          "item": "48",
+          "demerits": "0.50",
+          "description": "Warewashing facilities: installed, maintained & used; test strips",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-302.14 Provide a test kit that accurately measures sanitizer concentrations. -Pf\nObserved spoiled Quat test strips due to them getting wet. CDI - Manager ordered new test strips during inspection."
+        },
+        {
+          "item": "54",
+          "demerits": "1",
+          "description": "Garbage & refuse properly disposed; facilities maintained",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "REPEAT\n5-501.113(B) Keep dumpster, outside waste containers covered with tight-fitting lids or doors.\nObserved open dumpster doors."
+        }
+      ],
+      "violation_text": "10 - Handwashing sinks supplied & accessible: 6-301.12 Provide paper towels or approved alternative for hand drying at each handsink. -Pf\n5-202.12 Provide at least 100F water at handsinks.\nObserved missing paper towels for the kitchen hand sink. Observed 78 degree water in the kitchen hand sink. CDI - Paper towels were provided. Manager has submitted a work order to have the hot water turned on for the hand sink.\n\n23 - Proper date marking & disposition: REPEAT\n3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \nObserved missing date marks for an open gallon of milk. CDI - Manager labeled for the date it was opened.\n\n41 - Wiping cloths: properly used & stored: 3-304.14(B) Hold in-use wiping cloths in properly concentrated sanitizer between uses.\nObserved a soiled wiping cloth stored on a cart in the kitchen.\n\n47 - Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used: 4-402.11 Fixed equipment shall be spaced to allow access for cleaning around the equipment or sealed to adjoining equipment or walls.\nObserved missing caulk for sections of the 3-compartment sink.\n\n48 - Warewashing facilities: installed, maintained & used; test strips: 4-302.14 Provide a test kit that accurately measures sanitizer concentrations. -Pf\nObserved spoiled Quat test strips due to them getting wet. CDI - Manager ordered new test strips during inspection.\n\n54 - Garbage & refuse properly disposed; facilities maintained: REPEAT\n5-501.113(B) Keep dumpster, outside waste containers covered with tight-fitting lids or doors.\nObserved open dumpster doors.",
+      "result": "Score 96 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl98",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl98$ViolationDetails",
+      "inspection_date": "12/18/2026",
+      "facility_name": "CICI'S PIZZA #353",
+      "address": "10901 UNIVERSITY CITY BV SUITE 14\n \nCHARLOTTE, NC 28213",
+      "state_id": "2060018382",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "95",
+      "grade": "A",
+      "inspector_id": "3528",
+      "first_seen": "2026-12-21T19:13:17+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [
+        {
+          "item": "2",
+          "demerits": "0",
+          "description": "Certified Food Protection Manager",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "2-102.12 (A) PIC shall demonstrate knowledge by being a certified food protection manager. Observed no one in establishment with food protection manager certification.\n\n\n\n\n\n\nFor more information on becoming a certified food protection manager please visit: www.mecknc.gov/foodsafety"
+        },
+        {
+          "item": "16",
+          "demerits": "1.50",
+          "description": "Food-contact surfaces: cleaned & sanitized",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "4-601.11(A) Equipment food contact surfaces and utensils shall be clean to sight and touch. -Pf. Observed slicer stored as cleaned with visible food debris. Food employee stated they used and washed yesterday. CDI - PIC moved to three compartment sink for w/r/s. \n\n4-602.11 (E )Clean the equipment and utensils used with nonTCS foods as required to avoid contamination. Observed ice machine with heavy brown buildup inside. PIC stated establishment wipes out ice machine weekly. EHS stated ice machine needs to be w/r/s in order to prevent contamination and prevent buildup. Increase cleaning frequency."
+        },
+        {
+          "item": "20",
+          "demerits": "3",
+          "description": "Proper cooling time & temperatures",
+          "corrected_during_inspection": "Yes",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "TCS foods shall be cooled within 4 hours to 41F or less if prepared from ingredients at ambient temperature. P Observed spinach dip (85F not heated), 3 containers Alfredo (51F, 50F, 48F) and 1 container of cheese sauce (50F) prepped at 9:23am missing cooling window. PIC voluntarily discarded."
+        },
+        {
+          "item": "33",
+          "demerits": "0.50",
+          "description": "Proper cooling methods used; adequate equipment for temperature control",
+          "corrected_during_inspection": "Yes",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf Observed thick Alfredo, mac & cheese, and spinach dip cooling in deep plastic containers in WIC. CDI - PIC voluntarily discarded all items."
+        },
+        {
+          "item": "55",
+          "demerits": "0",
+          "description": "Physical facilities installed, maintained & clean",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "6-501.12 Floors, walls, ceilings including the attachments such as soap, towel dispensers; light fixtures; and heat/ac vent covers shall be clean. Caution should be used to minimize food exposure. Observed heavy buildup throughout walls in preparation area and pizza assembling station. Observed have you buildup of black debris throughout floors in preparation area, and dish pit. Increase cleaning frequency."
+        }
+      ],
+      "violation_text": "2 - Certified Food Protection Manager: 2-102.12 (A) PIC shall demonstrate knowledge by being a certified food protection manager. Observed no one in establishment with food protection manager certification.\n\n\n\n\n\n\nFor more information on becoming a certified food protection manager please visit: www.mecknc.gov/foodsafety\n\n16 - Food-contact surfaces: cleaned & sanitized: 4-601.11(A) Equipment food contact surfaces and utensils shall be clean to sight and touch. -Pf. Observed slicer stored as cleaned with visible food debris. Food employee stated they used and washed yesterday. CDI - PIC moved to three compartment sink for w/r/s. \n\n4-602.11 (E )Clean the equipment and utensils used with nonTCS foods as required to avoid contamination. Observed ice machine with heavy brown buildup inside. PIC stated establishment wipes out ice machine weekly. EHS stated ice machine needs to be w/r/s in order to prevent contamination and prevent buildup. Increase cleaning frequency.\n\n20 - Proper cooling time & temperatures: TCS foods shall be cooled within 4 hours to 41F or less if prepared from ingredients at ambient temperature. P Observed spinach dip (85F not heated), 3 containers Alfredo (51F, 50F, 48F) and 1 container of cheese sauce (50F) prepped at 9:23am missing cooling window. PIC voluntarily discarded.\n\n33 - Proper cooling methods used; adequate equipment for temperature control: 3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf Observed thick Alfredo, mac & cheese, and spinach dip cooling in deep plastic containers in WIC. CDI - PIC voluntarily discarded all items.\n\n55 - Physical facilities installed, maintained & clean: 6-501.12 Floors, walls, ceilings including the attachments such as soap, towel dispensers; light fixtures; and heat/ac vent covers shall be clean. Caution should be used to minimize food exposure. Observed heavy buildup throughout walls in preparation area and pizza assembling station. Observed have you buildup of black debris throughout floors in preparation area, and dish pit. Increase cleaning frequency.",
+      "result": "Score 95 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl97",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl97$ViolationDetails",
+      "inspection_date": "12/18/2026",
+      "facility_name": "CHUYITA'S MEXICAN RESTAURANT",
+      "address": "1727 SARDIS RD N STE A\n \nCHARLOTTE, NC 28270",
+      "state_id": "20600111283",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "95",
+      "grade": "A",
+      "inspector_id": "2882",
+      "first_seen": "2026-12-19T15:03:42+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [
+        {
+          "item": "16",
+          "demerits": "3",
+          "description": "Food-contact surfaces: cleaned & sanitized",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "Yes",
+          "comments": "4-501.114 Maintain sanitizer at correct concentrations when being used to sanitize. -P. OBSERVED sanitizer in both 3 comp sink and dish machine at 0ppm. The 3 comp solution was replaced to 200ppm quat solution. Facility will result to use of single use dishes until dish machine is repaired. EHS will be back in 3 days to check the unit. \n\n\n\nFor more information please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: Sanitizing Solutions - https://youtu.be/ykP2mr9CtRg and How to Test Sanitizer https://youtu.be/y0SjmnabFaY"
+        },
+        {
+          "item": "23",
+          "demerits": "1.50",
+          "description": "Proper date marking & disposition",
+          "corrected_during_inspection": "Yes",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \n\nObserved sauces in WI, pork intestines in RI without dates. CDI. PIC indicated that they were cooked yesterday and dated for yesterday. \nFacility does have a date marking procedure. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs ."
+        },
+        {
+          "item": "44",
+          "demerits": "0.50",
+          "description": "Utensils, equipment & linens: properly stored, dried & handled",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed wet stacking of dishes in the cleaned dish area. Repeat"
+        },
+        {
+          "item": "49",
+          "demerits": "0",
+          "description": "Non-food contact surfaces clean",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues. Observed cleaning needed in shelves in the WI cooler. Repeat\n**** facility has improved on cleaning."
+        },
+        {
+          "item": "53",
+          "demerits": "0",
+          "description": "Toilet facilities: properly constructed, supplied & cleaned",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "5-501.17 Provide a covered waste bin in female restrooms. Observed female restroom without covered bin."
+        }
+      ],
+      "violation_text": "16 - Food-contact surfaces: cleaned & sanitized: 4-501.114 Maintain sanitizer at correct concentrations when being used to sanitize. -P. OBSERVED sanitizer in both 3 comp sink and dish machine at 0ppm. The 3 comp solution was replaced to 200ppm quat solution. Facility will result to use of single use dishes until dish machine is repaired. EHS will be back in 3 days to check the unit. \n\n\n\nFor more information please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: Sanitizing Solutions - https://youtu.be/ykP2mr9CtRg and How to Test Sanitizer https://youtu.be/y0SjmnabFaY\n\n23 - Proper date marking & disposition: 3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \n\nObserved sauces in WI, pork intestines in RI without dates. CDI. PIC indicated that they were cooked yesterday and dated for yesterday. \nFacility does have a date marking procedure. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n\n44 - Utensils, equipment & linens: properly stored, dried & handled: 4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed wet stacking of dishes in the cleaned dish area. Repeat\n\n49 - Non-food contact surfaces clean: 4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues. Observed cleaning needed in shelves in the WI cooler. Repeat\n**** facility has improved on cleaning.\n\n53 - Toilet facilities: properly constructed, supplied & cleaned: 5-501.17 Provide a covered waste bin in female restrooms. Observed female restroom without covered bin.",
+      "result": "Score 95 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl96",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl96$ViolationDetails",
+      "inspection_date": "12/18/2026",
+      "facility_name": "CHOPT CREATIVE SALAD BLAKENEY",
+      "address": "9844 REA RD \n \nCHARLOTTE, NC 28277",
+      "state_id": "2060018523",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "97.50",
+      "grade": "A",
+      "inspector_id": "2398",
+      "first_seen": "2026-12-19T15:03:42+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [
+        {
+          "item": "8",
+          "demerits": "0",
+          "description": "Hands clean & properly washed",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "For more information on handwashing, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training video at the following web link, https://youtu.be/BH6CLGrH10M .\n2-301.14 (I) Wash hands after engaging in other activities that contaminate hands. -P - Observed 1 food employee handle soiled equipment at dish machine then proceed to handle clean equipment. CDI, employee washed hands."
+        },
+        {
+          "item": "20",
+          "demerits": "1.50",
+          "description": "Proper cooling time & temperatures",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-501.14(B) Quickly cool TCS foods that are prepared from room temperature ingredients. Food must be to 41F within 4 hours. -P. \nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\n\n\n\nFor more information, please visit: www.meckncgov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Cooling Food Safely https://www.youtube.com/watch?v=P6x8b1ZVOxU ."
+        },
+        {
+          "item": "23",
+          "demerits": "0",
+          "description": "Proper date marking & disposition",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \nObserved 1 container of sweet potato not date marked in front prep unit behind counter. CDI, item voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs ."
+        },
+        {
+          "item": "33",
+          "demerits": "0",
+          "description": "Proper cooling methods used; adequate equipment for temperature control",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf \n\nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Cooling Food Safely https://youtu.be/P6x8b1ZVOxU ."
+        },
+        {
+          "item": "44",
+          "demerits": "1",
+          "description": "Utensils, equipment & linens: properly stored, dried & handled",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed several stacks of metal pans and bowls wet stacked. Repeat."
+        }
+      ],
+      "violation_text": "8 - Hands clean & properly washed: For more information on handwashing, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training video at the following web link, https://youtu.be/BH6CLGrH10M .\n2-301.14 (I) Wash hands after engaging in other activities that contaminate hands. -P - Observed 1 food employee handle soiled equipment at dish machine then proceed to handle clean equipment. CDI, employee washed hands.\n\n20 - Proper cooling time & temperatures: 3-501.14(B) Quickly cool TCS foods that are prepared from room temperature ingredients. Food must be to 41F within 4 hours. -P. \nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\n\n\n\nFor more information, please visit: www.meckncgov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Cooling Food Safely https://www.youtube.com/watch?v=P6x8b1ZVOxU .\n\n23 - Proper date marking & disposition: 3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \nObserved 1 container of sweet potato not date marked in front prep unit behind counter. CDI, item voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n\n33 - Proper cooling methods used; adequate equipment for temperature control: 3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf \n\nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Cooling Food Safely https://youtu.be/P6x8b1ZVOxU .\n\n44 - Utensils, equipment & linens: properly stored, dried & handled: 4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed several stacks of metal pans and bowls wet stacked. Repeat.",
+      "result": "Score 97.50 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl95",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl95$ViolationDetails",
+      "inspection_date": "12/18/2026",
+      "facility_name": "CHICK FIL A # 00950 CAROLINA PAVILION",
+      "address": "9801 SOUTH BV \n \nCHARLOTTE, NC 28273",
+      "state_id": "20600110556",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "100",
+      "grade": "A",
+      "inspector_id": "3381",
+      "first_seen": "2026-12-19T15:03:42+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [],
+      "violation_text": "",
+      "result": "Score 100 / Grade A",
+      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
+    },
+    {
+      "search_label": "recent_restaurants",
+      "row_control": "ctl94",
+      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl94$ViolationDetails",
+      "inspection_date": "12/18/2026",
+      "facility_name": "BOJANGLES' #551",
+      "address": "9075 LAWYERS RD \n \nCHARLOTTE, NC 28227",
+      "state_id": "2060012942",
+      "establishment_type": "1 - Restaurant",
+      "final_score": "95.50",
+      "grade": "A",
+      "inspector_id": "3210",
+      "first_seen": "2026-12-19T15:03:42+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
+      "general_comments": "",
+      "violations": [
+        {
+          "item": "21",
+          "demerits": "1.50",
+          "description": "Proper hot holding temperatures",
+          "corrected_during_inspection": "Yes",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "3-501.16(A)(1) Maintain TCS foods in hot holding at 135F or above. -P- Observed several bo bites in the HH Drawers below 135F, and one filet in the HH Drawer below 135F. EHS notes back that the items that were closer to the middle or further back of the HH drawer were at 135F or above. \n-CDI- Food items below 135F were voluntarily discarded. \nEnsure proper HH at 135F and above. \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ ."
+        },
+        {
+          "item": "22",
+          "demerits": "1.50",
+          "description": "Proper cold holding temperatures",
+          "corrected_during_inspection": "Yes",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "3-501.16(A)(2) Maintain TCS foods in cold holding at 41F or less. -P- \nObserved lettuce and cheese in the prep top above 41F. PIC stated that the food items have been in the unit since early morning (approximately 5:00-6:00 AM)\nEHS further notes that food items out of temperature were above fill lines. EHS coached PIC on the importance of fill lines. \n-CDI- Food was voluntarily discarded. \nEnsure proper cold holding at 41F and below. \n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ ."
+        },
+        {
+          "item": "47",
+          "demerits": "0.50",
+          "description": "Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "4-501.11 Maintain equipment in good repair.\nObserved lowboy drive thru cooler not functioning at the time of the inspection. Facility was aware and not using. \n*This violation is a repeat however the violation was from a different part of the kitchen and has since been repaired. \nPOINTS MAINTAINED AT HALF. \nEnsure the cooler is repaired."
+        },
+        {
+          "item": "49",
+          "demerits": "0",
+          "description": "Non-food contact surfaces clean",
+          "corrected_during_inspection": "No",
+          "repeat": "No",
+          "verification_required": "No",
+          "comments": "4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues.\nObserved build up of food debris and residue present on the external portion of cooking and holding equipment and on some of the shelving in the Chicken WIC. \nEnsure non-food contact surfaces are cleaned and maintained as clean."
+        },
+        {
+          "item": "55",
+          "demerits": "1",
+          "description": "Physical facilities installed, maintained & clean",
+          "corrected_during_inspection": "No",
+          "repeat": "Yes",
+          "verification_required": "No",
+          "comments": "6-101.11/6-201.11 Floors, walls and ceilings shall be designed, constructed, and installed so they are smooth and easily cleanable. Floors shall be non-absorbent in areas subject to moisture.\nObserved low grout by the 3-comp sink on tiles. Observed base boards by the WIC with cracks and damage. Ensure the floors/baseboards are maintained as smooth and easily cleanable."
+        }
+      ],
+      "violation_text": "21 - Proper hot holding temperatures: 3-501.16(A)(1) Maintain TCS foods in hot holding at 135F or above. -P- Observed several bo bites in the HH Drawers below 135F, and one filet in the HH Drawer below 135F. EHS notes back that the items that were closer to the middle or further back of the HH drawer were at 135F or above. \n-CDI- Food items below 135F were voluntarily discarded. \nEnsure proper HH at 135F and above. \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ .\n\n22 - Proper cold holding temperatures: 3-501.16(A)(2) Maintain TCS foods in cold holding at 41F or less. -P- \nObserved lettuce and cheese in the prep top above 41F. PIC stated that the food items have been in the unit since early morning (approximately 5:00-6:00 AM)\nEHS further notes that food items out of temperature were above fill lines. EHS coached PIC on the importance of fill lines. \n-CDI- Food was voluntarily discarded. \nEnsure proper cold holding at 41F and below. \n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ .\n\n47 - Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used: 4-501.11 Maintain equipment in good repair.\nObserved lowboy drive thru cooler not functioning at the time of the inspection. Facility was aware and not using. \n*This violation is a repeat however the violation was from a different part of the kitchen and has since been repaired. \nPOINTS MAINTAINED AT HALF. \nEnsure the cooler is repaired.\n\n49 - Non-food contact surfaces clean: 4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues.\nObserved build up of food debris and residue present on the external portion of cooking and holding equipment and on some of the shelving in the Chicken WIC. \nEnsure non-food contact surfaces are cleaned and maintained as clean.\n\n55 - Physical facilities installed, maintained & clean: 6-101.11/6-201.11 Floors, walls and ceilings shall be designed, constructed, and installed so they are smooth and easily cleanable. Floors shall be non-absorbent in areas subject to moisture.\nObserved low grout by the 3-comp sink on tiles. Observed base boards by the WIC with cracks and damage. Ensure the floors/baseboards are maintained as smooth and easily cleanable.",
+      "result": "Score 95.50 / Grade A",
       "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
     },
     {
@@ -167900,365 +168409,6 @@
       ],
       "violation_text": "6 - Proper eating, tasting, drinking or tobacco use: 2-401.11 (A) Employees shall eat, drink, or use any form of tobacco only in designated areas where the contamination of exposed food, clean equipment and utensils, and other items needing protection can not result.\nObserved employee eating and drinking at prep table near grill. CDI - Employee moved to dining area to finish. Prep table was sanitized before further prep was conducted. - 0.5 -\n\n15 - Food separated & protected: 3-302.11 (A)(2) Separate types of raw animal foods from each other such as beef, fish, lamb, pork, and poultry during storage, preparation, holding, and display. -P. \nObserved raw chicken stored above raw beef in 3 door upright refrigerator. CDI - PIC rearranged storage order to stop any potential cross contamination. - 1.5 - \n\nFor more information on food storage order please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation\n\n47 - Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used: 4-501.11 Maintain equipment in good repair.\nObserved threshold of WIC damaged with a jagged metal edge. Repair - 0.5 -\n\n56 - Meets ventilation & lighting requirements; designated areas used: 6-403.11 (A)Areas designated for employees to eat and drink, shall be located so that food, equipment, linens, single service/use items are protected from contamination.\nObserved employee drink stored on front of house prep table without lid. CDI - Lid was placed on cup and cup was moved to lower shelf away from food/ food contact surfaces. - 0.5 -",
       "result": "Score 97 / Grade A",
-      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
-    },
-    {
-      "search_label": "recent_restaurants",
-      "row_control": "ctl97",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl97$ViolationDetails",
-      "inspection_date": "12/18/2026",
-      "facility_name": "COMFORT INN & SUITES",
-      "address": "19521 LIVERPOOL PY \n \nCORNELIUS, NC 28031",
-      "state_id": "2060019174",
-      "establishment_type": "1 - Restaurant",
-      "final_score": "96",
-      "grade": "A",
-      "inspector_id": "3023",
-      "first_seen": "2026-12-18T15:51:23+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
-      "general_comments": "No TPHC",
-      "violations": [
-        {
-          "item": "10",
-          "demerits": "1",
-          "description": "Handwashing sinks supplied & accessible",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "6-301.12 Provide paper towels or approved alternative for hand drying at each handsink. -Pf\n5-202.12 Provide at least 100F water at handsinks.\nObserved missing paper towels for the kitchen hand sink. Observed 78 degree water in the kitchen hand sink. CDI - Paper towels were provided. Manager has submitted a work order to have the hot water turned on for the hand sink."
-        },
-        {
-          "item": "23",
-          "demerits": "1.50",
-          "description": "Proper date marking & disposition",
-          "corrected_during_inspection": "Yes",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "REPEAT\n3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \nObserved missing date marks for an open gallon of milk. CDI - Manager labeled for the date it was opened."
-        },
-        {
-          "item": "41",
-          "demerits": "0",
-          "description": "Wiping cloths: properly used & stored",
-          "corrected_during_inspection": "No",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "3-304.14(B) Hold in-use wiping cloths in properly concentrated sanitizer between uses.\nObserved a soiled wiping cloth stored on a cart in the kitchen."
-        },
-        {
-          "item": "47",
-          "demerits": "0",
-          "description": "Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used",
-          "corrected_during_inspection": "No",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "4-402.11 Fixed equipment shall be spaced to allow access for cleaning around the equipment or sealed to adjoining equipment or walls.\nObserved missing caulk for sections of the 3-compartment sink."
-        },
-        {
-          "item": "48",
-          "demerits": "0.50",
-          "description": "Warewashing facilities: installed, maintained & used; test strips",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "4-302.14 Provide a test kit that accurately measures sanitizer concentrations. -Pf\nObserved spoiled Quat test strips due to them getting wet. CDI - Manager ordered new test strips during inspection."
-        },
-        {
-          "item": "54",
-          "demerits": "1",
-          "description": "Garbage & refuse properly disposed; facilities maintained",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "REPEAT\n5-501.113(B) Keep dumpster, outside waste containers covered with tight-fitting lids or doors.\nObserved open dumpster doors."
-        }
-      ],
-      "violation_text": "10 - Handwashing sinks supplied & accessible: 6-301.12 Provide paper towels or approved alternative for hand drying at each handsink. -Pf\n5-202.12 Provide at least 100F water at handsinks.\nObserved missing paper towels for the kitchen hand sink. Observed 78 degree water in the kitchen hand sink. CDI - Paper towels were provided. Manager has submitted a work order to have the hot water turned on for the hand sink.\n\n23 - Proper date marking & disposition: REPEAT\n3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \nObserved missing date marks for an open gallon of milk. CDI - Manager labeled for the date it was opened.\n\n41 - Wiping cloths: properly used & stored: 3-304.14(B) Hold in-use wiping cloths in properly concentrated sanitizer between uses.\nObserved a soiled wiping cloth stored on a cart in the kitchen.\n\n47 - Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used: 4-402.11 Fixed equipment shall be spaced to allow access for cleaning around the equipment or sealed to adjoining equipment or walls.\nObserved missing caulk for sections of the 3-compartment sink.\n\n48 - Warewashing facilities: installed, maintained & used; test strips: 4-302.14 Provide a test kit that accurately measures sanitizer concentrations. -Pf\nObserved spoiled Quat test strips due to them getting wet. CDI - Manager ordered new test strips during inspection.\n\n54 - Garbage & refuse properly disposed; facilities maintained: REPEAT\n5-501.113(B) Keep dumpster, outside waste containers covered with tight-fitting lids or doors.\nObserved open dumpster doors.",
-      "result": "Score 96 / Grade A",
-      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
-    },
-    {
-      "search_label": "recent_restaurants",
-      "row_control": "ctl96",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl96$ViolationDetails",
-      "inspection_date": "12/18/2026",
-      "facility_name": "CICI'S PIZZA #353",
-      "address": "10901 UNIVERSITY CITY BV SUITE 14\n \nCHARLOTTE, NC 28213",
-      "state_id": "2060018382",
-      "establishment_type": "1 - Restaurant",
-      "final_score": "95",
-      "grade": "A",
-      "inspector_id": "3528",
-      "first_seen": "2026-12-21T19:13:17+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
-      "general_comments": "",
-      "violations": [
-        {
-          "item": "2",
-          "demerits": "0",
-          "description": "Certified Food Protection Manager",
-          "corrected_during_inspection": "No",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "2-102.12 (A) PIC shall demonstrate knowledge by being a certified food protection manager. Observed no one in establishment with food protection manager certification.\n\n\n\n\n\n\nFor more information on becoming a certified food protection manager please visit: www.mecknc.gov/foodsafety"
-        },
-        {
-          "item": "16",
-          "demerits": "1.50",
-          "description": "Food-contact surfaces: cleaned & sanitized",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "4-601.11(A) Equipment food contact surfaces and utensils shall be clean to sight and touch. -Pf. Observed slicer stored as cleaned with visible food debris. Food employee stated they used and washed yesterday. CDI - PIC moved to three compartment sink for w/r/s. \n\n4-602.11 (E )Clean the equipment and utensils used with nonTCS foods as required to avoid contamination. Observed ice machine with heavy brown buildup inside. PIC stated establishment wipes out ice machine weekly. EHS stated ice machine needs to be w/r/s in order to prevent contamination and prevent buildup. Increase cleaning frequency."
-        },
-        {
-          "item": "20",
-          "demerits": "3",
-          "description": "Proper cooling time & temperatures",
-          "corrected_during_inspection": "Yes",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "TCS foods shall be cooled within 4 hours to 41F or less if prepared from ingredients at ambient temperature. P Observed spinach dip (85F not heated), 3 containers Alfredo (51F, 50F, 48F) and 1 container of cheese sauce (50F) prepped at 9:23am missing cooling window. PIC voluntarily discarded."
-        },
-        {
-          "item": "33",
-          "demerits": "0.50",
-          "description": "Proper cooling methods used; adequate equipment for temperature control",
-          "corrected_during_inspection": "Yes",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf Observed thick Alfredo, mac & cheese, and spinach dip cooling in deep plastic containers in WIC. CDI - PIC voluntarily discarded all items."
-        },
-        {
-          "item": "55",
-          "demerits": "0",
-          "description": "Physical facilities installed, maintained & clean",
-          "corrected_during_inspection": "No",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "6-501.12 Floors, walls, ceilings including the attachments such as soap, towel dispensers; light fixtures; and heat/ac vent covers shall be clean. Caution should be used to minimize food exposure. Observed heavy buildup throughout walls in preparation area and pizza assembling station. Observed have you buildup of black debris throughout floors in preparation area, and dish pit. Increase cleaning frequency."
-        }
-      ],
-      "violation_text": "2 - Certified Food Protection Manager: 2-102.12 (A) PIC shall demonstrate knowledge by being a certified food protection manager. Observed no one in establishment with food protection manager certification.\n\n\n\n\n\n\nFor more information on becoming a certified food protection manager please visit: www.mecknc.gov/foodsafety\n\n16 - Food-contact surfaces: cleaned & sanitized: 4-601.11(A) Equipment food contact surfaces and utensils shall be clean to sight and touch. -Pf. Observed slicer stored as cleaned with visible food debris. Food employee stated they used and washed yesterday. CDI - PIC moved to three compartment sink for w/r/s. \n\n4-602.11 (E )Clean the equipment and utensils used with nonTCS foods as required to avoid contamination. Observed ice machine with heavy brown buildup inside. PIC stated establishment wipes out ice machine weekly. EHS stated ice machine needs to be w/r/s in order to prevent contamination and prevent buildup. Increase cleaning frequency.\n\n20 - Proper cooling time & temperatures: TCS foods shall be cooled within 4 hours to 41F or less if prepared from ingredients at ambient temperature. P Observed spinach dip (85F not heated), 3 containers Alfredo (51F, 50F, 48F) and 1 container of cheese sauce (50F) prepped at 9:23am missing cooling window. PIC voluntarily discarded.\n\n33 - Proper cooling methods used; adequate equipment for temperature control: 3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf Observed thick Alfredo, mac & cheese, and spinach dip cooling in deep plastic containers in WIC. CDI - PIC voluntarily discarded all items.\n\n55 - Physical facilities installed, maintained & clean: 6-501.12 Floors, walls, ceilings including the attachments such as soap, towel dispensers; light fixtures; and heat/ac vent covers shall be clean. Caution should be used to minimize food exposure. Observed heavy buildup throughout walls in preparation area and pizza assembling station. Observed have you buildup of black debris throughout floors in preparation area, and dish pit. Increase cleaning frequency.",
-      "result": "Score 95 / Grade A",
-      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
-    },
-    {
-      "search_label": "recent_restaurants",
-      "row_control": "ctl95",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl95$ViolationDetails",
-      "inspection_date": "12/18/2026",
-      "facility_name": "CHUYITA'S MEXICAN RESTAURANT",
-      "address": "1727 SARDIS RD N STE A\n \nCHARLOTTE, NC 28270",
-      "state_id": "20600111283",
-      "establishment_type": "1 - Restaurant",
-      "final_score": "95",
-      "grade": "A",
-      "inspector_id": "2882",
-      "first_seen": "2026-12-19T15:03:42+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
-      "general_comments": "",
-      "violations": [
-        {
-          "item": "16",
-          "demerits": "3",
-          "description": "Food-contact surfaces: cleaned & sanitized",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "Yes",
-          "comments": "4-501.114 Maintain sanitizer at correct concentrations when being used to sanitize. -P. OBSERVED sanitizer in both 3 comp sink and dish machine at 0ppm. The 3 comp solution was replaced to 200ppm quat solution. Facility will result to use of single use dishes until dish machine is repaired. EHS will be back in 3 days to check the unit. \n\n\n\nFor more information please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: Sanitizing Solutions - https://youtu.be/ykP2mr9CtRg and How to Test Sanitizer https://youtu.be/y0SjmnabFaY"
-        },
-        {
-          "item": "23",
-          "demerits": "1.50",
-          "description": "Proper date marking & disposition",
-          "corrected_during_inspection": "Yes",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \n\nObserved sauces in WI, pork intestines in RI without dates. CDI. PIC indicated that they were cooked yesterday and dated for yesterday. \nFacility does have a date marking procedure. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs ."
-        },
-        {
-          "item": "44",
-          "demerits": "0.50",
-          "description": "Utensils, equipment & linens: properly stored, dried & handled",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed wet stacking of dishes in the cleaned dish area. Repeat"
-        },
-        {
-          "item": "49",
-          "demerits": "0",
-          "description": "Non-food contact surfaces clean",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues. Observed cleaning needed in shelves in the WI cooler. Repeat\n**** facility has improved on cleaning."
-        },
-        {
-          "item": "53",
-          "demerits": "0",
-          "description": "Toilet facilities: properly constructed, supplied & cleaned",
-          "corrected_during_inspection": "No",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "5-501.17 Provide a covered waste bin in female restrooms. Observed female restroom without covered bin."
-        }
-      ],
-      "violation_text": "16 - Food-contact surfaces: cleaned & sanitized: 4-501.114 Maintain sanitizer at correct concentrations when being used to sanitize. -P. OBSERVED sanitizer in both 3 comp sink and dish machine at 0ppm. The 3 comp solution was replaced to 200ppm quat solution. Facility will result to use of single use dishes until dish machine is repaired. EHS will be back in 3 days to check the unit. \n\n\n\nFor more information please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: Sanitizing Solutions - https://youtu.be/ykP2mr9CtRg and How to Test Sanitizer https://youtu.be/y0SjmnabFaY\n\n23 - Proper date marking & disposition: 3-501.17 (A) or (B) Date mark/label all TCS foods that are ready-to-eat once opened or prepared and are to be held for more than 24 hours. -Pf. Establish a date marking system consistent with 3-501.17 (A) or (B). Additional date marking system options are found in 3-501.17 (D). \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \n\nObserved sauces in WI, pork intestines in RI without dates. CDI. PIC indicated that they were cooked yesterday and dated for yesterday. \nFacility does have a date marking procedure. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n\n44 - Utensils, equipment & linens: properly stored, dried & handled: 4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed wet stacking of dishes in the cleaned dish area. Repeat\n\n49 - Non-food contact surfaces clean: 4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues. Observed cleaning needed in shelves in the WI cooler. Repeat\n**** facility has improved on cleaning.\n\n53 - Toilet facilities: properly constructed, supplied & cleaned: 5-501.17 Provide a covered waste bin in female restrooms. Observed female restroom without covered bin.",
-      "result": "Score 95 / Grade A",
-      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
-    },
-    {
-      "search_label": "recent_restaurants",
-      "row_control": "ctl94",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl94$ViolationDetails",
-      "inspection_date": "12/18/2026",
-      "facility_name": "CHOPT CREATIVE SALAD BLAKENEY",
-      "address": "9844 REA RD \n \nCHARLOTTE, NC 28277",
-      "state_id": "2060018523",
-      "establishment_type": "1 - Restaurant",
-      "final_score": "97.50",
-      "grade": "A",
-      "inspector_id": "2398",
-      "first_seen": "2026-12-19T15:03:42+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
-      "general_comments": "",
-      "violations": [
-        {
-          "item": "8",
-          "demerits": "0",
-          "description": "Hands clean & properly washed",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "For more information on handwashing, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training video at the following web link, https://youtu.be/BH6CLGrH10M .\n2-301.14 (I) Wash hands after engaging in other activities that contaminate hands. -P - Observed 1 food employee handle soiled equipment at dish machine then proceed to handle clean equipment. CDI, employee washed hands."
-        },
-        {
-          "item": "20",
-          "demerits": "1.50",
-          "description": "Proper cooling time & temperatures",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "3-501.14(B) Quickly cool TCS foods that are prepared from room temperature ingredients. Food must be to 41F within 4 hours. -P. \nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\n\n\n\nFor more information, please visit: www.meckncgov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Cooling Food Safely https://www.youtube.com/watch?v=P6x8b1ZVOxU ."
-        },
-        {
-          "item": "23",
-          "demerits": "0",
-          "description": "Proper date marking & disposition",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \nObserved 1 container of sweet potato not date marked in front prep unit behind counter. CDI, item voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs ."
-        },
-        {
-          "item": "33",
-          "demerits": "0",
-          "description": "Proper cooling methods used; adequate equipment for temperature control",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf \n\nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Cooling Food Safely https://youtu.be/P6x8b1ZVOxU ."
-        },
-        {
-          "item": "44",
-          "demerits": "1",
-          "description": "Utensils, equipment & linens: properly stored, dried & handled",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed several stacks of metal pans and bowls wet stacked. Repeat."
-        }
-      ],
-      "violation_text": "8 - Hands clean & properly washed: For more information on handwashing, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training video at the following web link, https://youtu.be/BH6CLGrH10M .\n2-301.14 (I) Wash hands after engaging in other activities that contaminate hands. -P - Observed 1 food employee handle soiled equipment at dish machine then proceed to handle clean equipment. CDI, employee washed hands.\n\n20 - Proper cooling time & temperatures: 3-501.14(B) Quickly cool TCS foods that are prepared from room temperature ingredients. Food must be to 41F within 4 hours. -P. \nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\n\n\n\nFor more information, please visit: www.meckncgov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Cooling Food Safely https://www.youtube.com/watch?v=P6x8b1ZVOxU .\n\n23 - Proper date marking & disposition: 3-501.18 Discard the food requiring date labels once time/temperature window has expired, if it has not been labeled, or if the label is incorrect. -P The PIC should train and assign staff to monitor date marking to prevent the use of food products that are no longer in compliance with 3-501.17 (A), (B), or (C) \nObserved 1 container of sweet potato not date marked in front prep unit behind counter. CDI, item voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Date Marking Food Safely https://youtu.be/BOPsSNUajYs .\n\n33 - Proper cooling methods used; adequate equipment for temperature control: 3-501.15 Quickly cool foods. Use methods such as open/vented shallow pans, large ice baths and active stirring. Cold air must flow around product to remove the heat. -Pf \n\nObserved pre-cooked chicken portioned this morning at 9:32 am and placed in deep covered containers between 43-44 degrees after 4 hours. Observed pan of lettuce placed on holding line prepared today at 50 degrees F. CDI, foods voluntarily discarded. \n\nFor more information, please visit: https://health.mecknc.gov/envhealth/food-and-facilities-sanitation or view our training videos at the following weblinks: What are TCS Foods https://youtu.be/bRvqAETDjQU and Cooling Food Safely https://youtu.be/P6x8b1ZVOxU .\n\n44 - Utensils, equipment & linens: properly stored, dried & handled: 4-903.11(B)(1) Clean equipment and utensils shall be stored in a self-draining position that allows for air drying. Observed several stacks of metal pans and bowls wet stacked. Repeat.",
-      "result": "Score 97.50 / Grade A",
-      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
-    },
-    {
-      "search_label": "recent_restaurants",
-      "row_control": "ctl93",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl93$ViolationDetails",
-      "inspection_date": "12/18/2026",
-      "facility_name": "CHICK FIL A # 00950 CAROLINA PAVILION",
-      "address": "9801 SOUTH BV \n \nCHARLOTTE, NC 28273",
-      "state_id": "20600110556",
-      "establishment_type": "1 - Restaurant",
-      "final_score": "100",
-      "grade": "A",
-      "inspector_id": "3381",
-      "first_seen": "2026-12-19T15:03:42+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
-      "general_comments": "",
-      "violations": [],
-      "violation_text": "",
-      "result": "Score 100 / Grade A",
-      "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
-    },
-    {
-      "search_label": "recent_restaurants",
-      "row_control": "ctl92",
-      "detail_target": "ctl00$PageContent$VW_PUBLIC_ESTINSPTableControlRepeater$ctl92$ViolationDetails",
-      "inspection_date": "12/18/2026",
-      "facility_name": "BOJANGLES' #551",
-      "address": "9075 LAWYERS RD \n \nCHARLOTTE, NC 28227",
-      "state_id": "2060012942",
-      "establishment_type": "1 - Restaurant",
-      "final_score": "95.50",
-      "grade": "A",
-      "inspector_id": "3210",
-      "first_seen": "2026-12-19T15:03:42+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
-      "general_comments": "",
-      "violations": [
-        {
-          "item": "21",
-          "demerits": "1.50",
-          "description": "Proper hot holding temperatures",
-          "corrected_during_inspection": "Yes",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "3-501.16(A)(1) Maintain TCS foods in hot holding at 135F or above. -P- Observed several bo bites in the HH Drawers below 135F, and one filet in the HH Drawer below 135F. EHS notes back that the items that were closer to the middle or further back of the HH drawer were at 135F or above. \n-CDI- Food items below 135F were voluntarily discarded. \nEnsure proper HH at 135F and above. \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ ."
-        },
-        {
-          "item": "22",
-          "demerits": "1.50",
-          "description": "Proper cold holding temperatures",
-          "corrected_during_inspection": "Yes",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "3-501.16(A)(2) Maintain TCS foods in cold holding at 41F or less. -P- \nObserved lettuce and cheese in the prep top above 41F. PIC stated that the food items have been in the unit since early morning (approximately 5:00-6:00 AM)\nEHS further notes that food items out of temperature were above fill lines. EHS coached PIC on the importance of fill lines. \n-CDI- Food was voluntarily discarded. \nEnsure proper cold holding at 41F and below. \n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ ."
-        },
-        {
-          "item": "47",
-          "demerits": "0.50",
-          "description": "Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "4-501.11 Maintain equipment in good repair.\nObserved lowboy drive thru cooler not functioning at the time of the inspection. Facility was aware and not using. \n*This violation is a repeat however the violation was from a different part of the kitchen and has since been repaired. \nPOINTS MAINTAINED AT HALF. \nEnsure the cooler is repaired."
-        },
-        {
-          "item": "49",
-          "demerits": "0",
-          "description": "Non-food contact surfaces clean",
-          "corrected_during_inspection": "No",
-          "repeat": "No",
-          "verification_required": "No",
-          "comments": "4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues.\nObserved build up of food debris and residue present on the external portion of cooking and holding equipment and on some of the shelving in the Chicken WIC. \nEnsure non-food contact surfaces are cleaned and maintained as clean."
-        },
-        {
-          "item": "55",
-          "demerits": "1",
-          "description": "Physical facilities installed, maintained & clean",
-          "corrected_during_inspection": "No",
-          "repeat": "Yes",
-          "verification_required": "No",
-          "comments": "6-101.11/6-201.11 Floors, walls and ceilings shall be designed, constructed, and installed so they are smooth and easily cleanable. Floors shall be non-absorbent in areas subject to moisture.\nObserved low grout by the 3-comp sink on tiles. Observed base boards by the WIC with cracks and damage. Ensure the floors/baseboards are maintained as smooth and easily cleanable."
-        }
-      ],
-      "violation_text": "21 - Proper hot holding temperatures: 3-501.16(A)(1) Maintain TCS foods in hot holding at 135F or above. -P- Observed several bo bites in the HH Drawers below 135F, and one filet in the HH Drawer below 135F. EHS notes back that the items that were closer to the middle or further back of the HH drawer were at 135F or above. \n-CDI- Food items below 135F were voluntarily discarded. \nEnsure proper HH at 135F and above. \n\n\n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ .\n\n22 - Proper cold holding temperatures: 3-501.16(A)(2) Maintain TCS foods in cold holding at 41F or less. -P- \nObserved lettuce and cheese in the prep top above 41F. PIC stated that the food items have been in the unit since early morning (approximately 5:00-6:00 AM)\nEHS further notes that food items out of temperature were above fill lines. EHS coached PIC on the importance of fill lines. \n-CDI- Food was voluntarily discarded. \nEnsure proper cold holding at 41F and below. \n\nFor more information, please visit: www.mecknc.gov/foodsafety or view our training videos at the following weblinks: What are TCS Foods https://www.youtube.com/watch?v=q0iLZb7v0UM and Safe Food Temperatures https://youtu.be/tXP09IK-1TQ .\n\n47 - Equipment, food & non-food contact surfaces approved, cleanable, properly designed, constructed & used: 4-501.11 Maintain equipment in good repair.\nObserved lowboy drive thru cooler not functioning at the time of the inspection. Facility was aware and not using. \n*This violation is a repeat however the violation was from a different part of the kitchen and has since been repaired. \nPOINTS MAINTAINED AT HALF. \nEnsure the cooler is repaired.\n\n49 - Non-food contact surfaces clean: 4-601.11(C ) Keep non food contact surfaces of equipment clean to avoid build up of dust, food residue or debris.4-602.13 Non food contact surfaces of equipment shall be cleaned frequently to preclude accumulation of soil residues.\nObserved build up of food debris and residue present on the external portion of cooking and holding equipment and on some of the shelving in the Chicken WIC. \nEnsure non-food contact surfaces are cleaned and maintained as clean.\n\n55 - Physical facilities installed, maintained & clean: 6-101.11/6-201.11 Floors, walls and ceilings shall be designed, constructed, and installed so they are smooth and easily cleanable. Floors shall be non-absorbent in areas subject to moisture.\nObserved low grout by the 3-comp sink on tiles. Observed base boards by the WIC with cracks and damage. Ensure the floors/baseboards are maintained as smooth and easily cleanable.",
-      "result": "Score 95.50 / Grade A",
       "official_url": "https://public.cdpehs.com/NCENVPBL/ESTABLISHMENT/ShowESTABLISHMENTTablePage.aspx?ESTTST_CTY=60"
     },
     {
@@ -169011,7 +169161,7 @@
       "grade": "B",
       "inspector_id": "2398",
       "first_seen": "2026-12-18T15:51:23+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -170697,7 +170847,7 @@
       "grade": "B",
       "inspector_id": "3602",
       "first_seen": "2026-12-17T15:53:03+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "EHS will return for a verification to ensure facility can provide invoices for yogurt purchased through an approved source. \nEHS also discussed with PIC the procedures for properly cooling foods.",
       "violations": [
         {
@@ -178596,7 +178746,7 @@
       "grade": "B",
       "inspector_id": "2134",
       "first_seen": "2026-12-11T02:43:56+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Reinspection may be requested by calling 980-314-1620.",
       "violations": [
         {
@@ -181557,7 +181707,7 @@
       "grade": "B",
       "inspector_id": "3439",
       "first_seen": "2026-12-02T07:02:45+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "For reinspection contact the main office at (980) 314-1620",
       "violations": [
         {
@@ -195510,7 +195660,7 @@
       "grade": "B",
       "inspector_id": "2398",
       "first_seen": "2026-11-25T19:25:38+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "",
       "violations": [
         {
@@ -195639,7 +195789,7 @@
       "grade": "B",
       "inspector_id": "3602",
       "first_seen": "2026-11-25T19:25:38+00:00",
-      "last_seen": "2026-12-31T17:21:32+00:00",
+      "last_seen": "2027-01-01T17:36:06+00:00",
       "general_comments": "Observed cooked rice sitting out on the counter at 70F. PIC stated rice was from the previous day and he was going to discard it. PIC should make sure items that are not intended for use are discarded and not left sitting out. \nTo request a re-inspection please call (980) 314-1620.",
       "violations": [
         {
